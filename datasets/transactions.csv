@@ -1,0 +1,951 @@
+transaction_id,timestamp,user_id,card_number,card_type,amount,currency,merchant,merchant_category,transaction_type,country,city,is_fraud,fraud_type,hour,day_of_week,account_age_days,distance_from_home_km
+TXN_0e9f96d9-8f6,2025-12-30T17:57:30.309344,USER_0469,9824,MASTERCARD,628.72,USD,McDonalds,online_shopping,withdrawal,Germany,Hamburg,False,,12,1,1055,22
+TXN_8cb29eeb-e10,2025-12-30T17:57:30.524261,USER_0218,7742,VISA,349.57,USD,Spotify,restaurant,withdrawal,Germany,Frankfurt,False,,6,1,701,19
+TXN_74d7083a-239,2025-12-30T17:57:30.729297,USER_0034,4875,MASTERCARD,252.54,USD,Pizza Hut,grocery,withdrawal,Spain,Madrid,False,,17,1,1881,22
+TXN_86af6bfd-f2c,2025-12-30T17:57:30.932958,USER_0125,6537,MASTERCARD,211.09,USD,Starbucks,gas_station,purchase,France,Lyon,False,,16,1,2882,45
+TXN_ce789216-a90,2025-12-30T17:57:31.136164,USER_0238,3653,AMEX,538.94,USD,Starbucks,gas_station,purchase,UK,Birmingham,False,,15,1,2294,11
+TXN_81ce7295-4c7,2025-12-30T17:57:31.346726,USER_0237,8370,DISCOVER,776.18,USD,Carrefour,gas_station,online_payment,Germany,Berlin,False,,19,1,3347,30
+TXN_e52bda16-95d,2025-12-30T17:57:31.559726,USER_0374,5887,DISCOVER,456.43,USD,Starbucks,travel,withdrawal,UAE,Dubai,False,,12,1,1943,21
+TXN_c5f431f6-436,2025-12-30T17:57:31.765384,USER_0174,3676,DISCOVER,621.42,USD,Afriquia,fashion,transfer,Germany,Hamburg,False,,14,1,1901,18
+TXN_5414fd55-14a,2025-12-30T17:57:31.975369,USER_0357,9683,VISA,984.01,USD,McDonalds,travel,withdrawal,USA,New York,False,,22,1,3156,26
+TXN_8fccd1ba-a59,2025-12-30T17:57:32.193878,USER_0029,7697,MASTERCARD,767.49,USD,Expedia,retail,online_payment,Spain,Seville,False,,20,1,443,23
+TXN_62eb192d-9b0,2025-12-30T17:57:32.397258,USER_0491,3413,VISA,635.77,USD,Spotify,gas_station,purchase,Germany,Munich,False,,22,1,2728,9
+TXN_fae450d0-d7d,2025-12-30T17:57:32.600258,USER_0250,2673,MASTERCARD,793.22,USD,Marjane,online_shopping,transfer,Morocco,Marrakech,False,,22,1,3379,40
+TXN_e8219e0a-f80,2025-12-30T17:57:32.803929,USER_0483,8049,DISCOVER,18.14,USD,Target,gas_station,transfer,Spain,Barcelona,False,,22,1,2293,40
+TXN_c47a5522-aa3,2025-12-30T17:57:33.011548,USER_0087,7291,DISCOVER,132.34,USD,BP,restaurant,withdrawal,Germany,Frankfurt,False,,17,1,3450,34
+TXN_174c8262-f1e,2025-12-30T17:57:33.215675,USER_0133,3406,VISA,301.89,USD,Expedia,travel,transfer,Morocco,Casablanca,False,,23,1,3101,50
+TXN_1fbbdfc1-4dc,2025-12-30T17:57:33.420520,USER_0321,3965,DISCOVER,504.37,USD,Afriquia,travel,transfer,Germany,Hamburg,False,,13,1,2707,3
+TXN_1af6457f-c84,2025-12-30T17:57:33.625878,USER_0121,2923,MASTERCARD,439.94,USD,Amazon,fashion,transfer,France,Paris,False,,6,1,2325,42
+TXN_ac526562-e60,2025-12-30T17:57:33.841606,USER_0170,2341,AMEX,62.13,USD,Amazon,travel,transfer,UAE,Abu Dhabi,False,,7,1,3411,45
+TXN_dc5015a5-81d,2025-12-30T17:57:34.047139,USER_0493,8618,VISA,230.35,USD,Amazon,restaurant,transfer,USA,Miami,False,,9,1,3159,19
+TXN_d552f02c-dfb,2025-12-30T17:57:34.254563,USER_0312,8585,AMEX,801.77,USD,Target,travel,transfer,France,Toulouse,False,,11,1,699,44
+TXN_2086a017-344,2025-12-30T17:57:34.459841,USER_0049,0646,MASTERCARD,418.44,USD,Google Play,travel,withdrawal,Germany,Hamburg,False,,22,1,442,20
+TXN_9d8c658a-797,2025-12-30T17:57:34.663235,USER_0269,5316,VISA,275.79,USD,Starbucks,online_shopping,transfer,UAE,Abu Dhabi,False,,12,1,2286,28
+TXN_e1bae44e-db1,2025-12-30T17:57:34.869512,USER_0135,7592,AMEX,307.55,USD,Amazon,retail,purchase,USA,Los Angeles,False,,20,1,247,43
+TXN_40a81d2b-881,2025-12-30T17:57:35.073908,USER_0157,6032,DISCOVER,352.32,USD,Afriquia,gas_station,online_payment,Morocco,Casablanca,False,,23,1,1192,2
+TXN_50f7a3bb-c9d,2025-12-30T17:57:35.277201,USER_0139,5523,DISCOVER,782.49,USD,Target,travel,transfer,France,Toulouse,False,,21,1,2909,46
+TXN_abe73037-246,2025-12-30T17:57:35.480493,USER_0369,4031,DISCOVER,708.71,USD,KFC,travel,transfer,Germany,Frankfurt,False,,9,1,2630,3
+TXN_6cb37b2b-5aa,2025-12-30T17:57:35.683597,USER_0414,7366,MASTERCARD,305.54,USD,Marjane,entertainment,online_payment,USA,Miami,False,,18,1,2876,29
+TXN_67608166-3fa,2025-12-30T17:57:35.887825,USER_0235,4569,VISA,444.13,USD,Starbucks,electronics,online_payment,Morocco,Rabat,False,,18,1,3335,2
+TXN_293e0233-235,2025-12-30T17:57:36.091215,USER_0298,0269,DISCOVER,735.09,USD,Spotify,retail,purchase,Morocco,Tangier,False,,12,1,1072,13
+TXN_864bbf28-979,2025-12-30T17:57:36.295340,USER_0367,2617,VISA,135.89,USD,Pizza Hut,electronics,transfer,France,Paris,False,,10,1,2580,36
+TXN_a8081060-1e8,2025-12-30T17:57:36.500588,USER_0103,7050,VISA,910.62,USD,KFC,gas_station,purchase,Germany,Frankfurt,False,,7,1,1833,50
+TXN_d09e1d65-160,2025-12-30T17:57:36.710247,USER_0229,2900,DISCOVER,307.25,USD,Walmart,entertainment,transfer,Spain,Madrid,False,,13,1,1881,27
+TXN_93d351ec-4b1,2025-12-30T17:57:36.923145,USER_0306,8979,AMEX,407.78,USD,Apple Store,fashion,online_payment,UK,Manchester,False,,17,1,618,47
+TXN_1230664b-253,2025-12-30T17:57:37.129878,USER_0170,9874,VISA,448.37,USD,Airbnb,travel,transfer,Germany,Munich,False,,23,1,184,34
+TXN_31806f54-8d4,2025-12-30T17:57:37.337404,USER_0497,3508,DISCOVER,53.5,USD,Airbnb,grocery,purchase,UK,Birmingham,False,,19,1,1361,3
+TXN_c3db6e44-989,2025-12-30T17:57:37.542469,USER_0159,8502,DISCOVER,512.64,USD,Apple Store,electronics,withdrawal,USA,Miami,False,,14,1,76,45
+TXN_cab229bd-b8c,2025-12-30T17:57:37.746994,USER_0191,3595,DISCOVER,67.42,USD,Google Play,gas_station,transfer,UAE,Dubai,False,,21,1,877,44
+TXN_53cc7b42-c10,2025-12-30T17:57:37.950173,USER_0119,6311,AMEX,831.6,USD,Amazon,fashion,transfer,Morocco,Casablanca,False,,17,1,3112,19
+TXN_036596d1-572,2025-12-30T17:57:38.153006,USER_0340,2403,VISA,477.96,USD,Target,entertainment,withdrawal,UK,Liverpool,False,,14,1,1039,31
+TXN_30a65771-80e,2025-12-30T17:57:38.356272,USER_0041,1599,DISCOVER,299.75,USD,Afriquia,gas_station,transfer,France,Lyon,False,,11,1,1341,29
+TXN_bdd845cf-ccd,2025-12-30T17:57:38.561052,USER_0351,6566,AMEX,526.91,USD,Amazon,retail,withdrawal,Germany,Berlin,False,,23,1,2837,45
+TXN_b709cbb2-1bf,2025-12-30T17:57:38.765811,USER_0077,4320,AMEX,88.97,USD,Netflix,travel,purchase,Spain,Valencia,False,,10,1,1555,4
+TXN_2ae2eeb3-5c7,2025-12-30T17:57:38.972149,USER_0056,0173,MASTERCARD,119.92,USD,Google Play,restaurant,purchase,Germany,Hamburg,False,,10,1,2795,32
+TXN_a53544f0-3b4,2025-12-30T17:57:39.176265,USER_0497,6137,VISA,58.27,USD,Starbucks,entertainment,purchase,France,Paris,False,,13,1,151,33
+TXN_0c119018-b09,2025-12-30T17:57:39.379337,USER_0479,4762,AMEX,994.42,USD,Pizza Hut,gas_station,online_payment,France,Lyon,False,,21,1,3429,25
+TXN_281230a1-aaa,2025-12-30T17:57:39.583799,USER_0442,2443,AMEX,866.45,USD,Airbnb,gas_station,purchase,Spain,Seville,False,,15,1,2121,47
+TXN_7dadbabd-430,2025-12-30T17:57:39.787006,USER_0287,1008,VISA,518.12,USD,Shell,online_shopping,withdrawal,UAE,Dubai,False,,12,1,2398,49
+TXN_670edb81-52e,2025-12-30T17:57:39.991637,USER_0217,4483,VISA,227.95,USD,Walmart,entertainment,purchase,UK,Liverpool,False,,8,1,1292,18
+TXN_94470ffb-9ef,2025-12-30T17:57:40.195543,USER_0350,3360,MASTERCARD,688.67,USD,Shell,travel,purchase,France,Lyon,False,,23,1,3059,11
+TXN_77427454-acf,2025-12-30T17:57:40.401173,USER_0112,6425,MASTERCARD,379.49,USD,Starbucks,retail,transfer,France,Nice,False,,15,1,2174,14
+TXN_d473ec99-895,2025-12-30T17:57:40.615122,USER_0144,1569,AMEX,582.89,USD,Pizza Hut,entertainment,transfer,Morocco,Agadir,False,,12,1,3615,3
+TXN_c1898215-490,2025-12-30T17:57:40.818949,USER_0110,1918,DISCOVER,557.88,USD,Total,restaurant,withdrawal,Spain,Seville,False,,22,1,1177,0
+TXN_87a712b8-ad0,2025-12-30T17:57:41.027308,USER_0124,3004,VISA,35.79,USD,Google Play,grocery,online_payment,UK,Manchester,False,,15,1,3392,40
+TXN_12d028c0-a9b,2025-12-30T17:57:41.231093,USER_0206,6568,VISA,866.75,USD,Total,electronics,online_payment,Germany,Hamburg,False,,7,1,1015,32
+TXN_a8f5ff7d-80e,2025-12-30T17:57:41.441301,USER_0179,7409,AMEX,51.5,USD,Starbucks,fashion,purchase,USA,Los Angeles,False,,11,1,2719,16
+TXN_e8de2148-a84,2025-12-30T17:57:41.646694,USER_0434,9041,VISA,544.02,USD,Starbucks,entertainment,online_payment,France,Toulouse,False,,16,1,1725,31
+TXN_a4cb92ac-fdb,2025-12-30T17:57:41.852766,USER_0052,3910,VISA,783.92,USD,Apple Store,entertainment,online_payment,UAE,Dubai,False,,13,1,3293,41
+TXN_269b9e5c-845,2025-12-30T17:57:42.056596,USER_0012,1706,AMEX,997.18,USD,KFC,restaurant,withdrawal,Spain,Barcelona,False,,18,1,1457,27
+TXN_390d211e-305,2025-12-30T17:57:42.262175,USER_0103,2930,AMEX,13.23,USD,Google Play,travel,online_payment,UAE,Dubai,False,,22,1,535,5
+TXN_f232ee9b-482,2025-12-30T17:57:42.467613,USER_0442,6146,AMEX,453.38,USD,KFC,retail,purchase,France,Nice,False,,9,1,3104,44
+TXN_5bb4f326-368,2025-12-30T17:57:42.674167,USER_0223,8782,MASTERCARD,780.58,USD,Marjane,restaurant,online_payment,UK,Manchester,False,,17,1,3152,9
+TXN_a6cc5b9d-e1f,2025-12-30T17:57:42.927383,USER_0483,6541,MASTERCARD,384.55,USD,Total,electronics,transfer,USA,Los Angeles,False,,20,1,2535,4
+TXN_51f05c45-c1a,2025-12-30T17:57:43.398219,USER_0213,1749,VISA,337.0,USD,Expedia,grocery,withdrawal,UAE,Sharjah,False,,8,1,882,45
+TXN_4969c5d6-7e9,2025-12-30T17:57:43.830709,USER_0191,9532,AMEX,486.35,USD,Amazon,grocery,transfer,Spain,Madrid,False,,23,1,2298,37
+TXN_9250c7f5-e9e,2025-12-30T17:57:44.056251,USER_0030,8122,DISCOVER,712.19,USD,Netflix,electronics,online_payment,Germany,Hamburg,False,,16,1,3576,44
+TXN_ecea2cc8-119,2025-12-30T17:57:44.273926,USER_0413,2022,AMEX,987.87,USD,Shell,gas_station,online_payment,UAE,Dubai,False,,14,1,507,33
+TXN_c0db7cbc-913,2025-12-30T17:57:44.482355,USER_0406,6232,AMEX,951.74,USD,Expedia,entertainment,withdrawal,France,Toulouse,False,,20,1,3015,9
+TXN_fb6cc6c5-373,2025-12-30T17:57:44.694052,USER_0082,3775,AMEX,972.08,USD,Spotify,electronics,purchase,USA,Houston,False,,7,1,3382,6
+TXN_929d800e-01b,2025-12-30T17:57:44.902314,USER_0345,5237,VISA,64.38,USD,Pizza Hut,travel,transfer,Germany,Berlin,False,,8,1,2069,23
+TXN_274c39e2-9f7,2025-12-30T17:57:45.106645,USER_0136,2424,DISCOVER,495.6,USD,Booking.com,fashion,transfer,Germany,Hamburg,False,,6,1,2437,6
+TXN_d85019be-ee9,2025-12-30T17:57:45.317785,USER_0080,2487,VISA,49.5,USD,Pizza Hut,fashion,transfer,Germany,Frankfurt,False,,13,1,3330,13
+TXN_d56e8abd-225,2025-12-30T17:57:45.521349,USER_0425,7063,MASTERCARD,486.2,USD,BP,fashion,withdrawal,UAE,Dubai,False,,15,1,1705,4
+TXN_0c21cc2a-eab,2025-12-30T17:57:45.724625,USER_0167,7382,VISA,86.88,USD,Booking.com,travel,withdrawal,UAE,Sharjah,False,,18,1,2256,24
+TXN_b0378fc6-c4c,2025-12-30T17:57:45.927927,USER_0183,2676,DISCOVER,955.17,USD,Booking.com,restaurant,transfer,UK,Liverpool,False,,9,1,2789,35
+TXN_8b7430c2-ef6,2025-12-30T17:57:46.134771,USER_0390,6583,AMEX,176.28,USD,Walmart,travel,transfer,UK,Birmingham,False,,13,1,747,40
+TXN_87550ff3-467,2025-12-30T17:57:46.338398,USER_0277,6219,AMEX,614.22,USD,Apple Store,online_shopping,online_payment,USA,Chicago,False,,19,1,1682,36
+TXN_0bdee7e0-6a8,2025-12-30T17:57:46.543408,USER_0267,7082,VISA,513.03,USD,Expedia,fashion,transfer,UK,Manchester,False,,14,1,2577,6
+TXN_1144e318-93d,2025-12-30T17:57:46.747654,USER_0051,6321,MASTERCARD,836.56,USD,Booking.com,entertainment,online_payment,France,Marseille,False,,15,1,2429,45
+TXN_ac826c47-69c,2025-12-30T17:57:46.952180,USER_0456,0166,AMEX,947.55,USD,Amazon,fashion,online_payment,France,Toulouse,False,,22,1,2343,27
+TXN_5e3cbfdf-83d,2025-12-30T17:57:47.155693,USER_0462,1623,VISA,14.81,USD,Spotify,entertainment,transfer,UAE,Abu Dhabi,False,,16,1,2052,3
+TXN_e2c9cf72-2d0,2025-12-30T17:57:47.361650,USER_0009,7915,MASTERCARD,235.69,USD,Airbnb,travel,withdrawal,Morocco,Rabat,False,,9,1,707,21
+TXN_77a3762a-d0f,2025-12-30T17:57:47.737996,USER_0117,1163,AMEX,567.14,USD,Booking.com,online_shopping,online_payment,UAE,Dubai,False,,21,1,1230,10
+TXN_761fbaaf-7ec,2025-12-30T17:57:47.989354,USER_0009,7121,AMEX,858.2,USD,Google Play,online_shopping,withdrawal,Germany,Frankfurt,False,,18,1,2459,17
+TXN_ea2f365d-04f,2025-12-30T17:57:48.231127,USER_0243,1995,DISCOVER,515.15,USD,Marjane,grocery,purchase,UK,London,False,,7,1,2131,46
+TXN_ad5c4849-e5f,2025-12-30T17:57:48.435960,USER_0078,9775,MASTERCARD,881.69,USD,Apple Store,electronics,purchase,France,Lyon,False,,21,1,211,4
+TXN_80ad1be5-228,2025-12-30T17:57:48.639237,USER_0152,6209,MASTERCARD,275.53,USD,KFC,grocery,online_payment,UK,Birmingham,False,,10,1,1005,42
+TXN_7fed19cc-5df,2025-12-30T17:57:48.844168,USER_0431,8190,VISA,429.29,USD,Spotify,grocery,withdrawal,Germany,Hamburg,False,,13,1,3060,20
+TXN_cd74a8d0-cc3,2025-12-30T17:57:49.048117,USER_0434,6622,DISCOVER,109.5,USD,Shell,online_shopping,purchase,UK,London,False,,10,1,2093,48
+TXN_b0512f67-581,2025-12-30T17:57:49.252686,USER_0169,6011,AMEX,44.93,USD,Google Play,online_shopping,withdrawal,France,Marseille,False,,14,1,1705,35
+TXN_ee268dae-f4b,2025-12-30T17:57:49.456918,USER_0300,8794,VISA,250.31,USD,Target,online_shopping,online_payment,France,Nice,False,,18,1,3530,46
+TXN_d635f728-bc2,2025-12-30T17:57:49.669358,USER_0076,7387,DISCOVER,164.78,USD,Afriquia,electronics,purchase,Morocco,Casablanca,False,,16,1,1031,21
+TXN_a5fc2cb5-e2e,2025-12-30T17:57:49.874035,USER_0326,2341,AMEX,999.78,USD,McDonalds,electronics,online_payment,UAE,Sharjah,False,,21,1,3499,46
+TXN_cc865edc-663,2025-12-30T17:57:50.077639,USER_0476,8868,AMEX,719.3,USD,Afriquia,electronics,purchase,Germany,Munich,False,,11,1,3571,5
+TXN_c6f8324e-a33,2025-12-30T17:57:50.280935,USER_0019,3736,AMEX,901.82,USD,Starbucks,fashion,transfer,UAE,Dubai,False,,18,1,1228,47
+TXN_e6070c06-1d7,2025-12-30T17:57:50.484586,USER_0099,4014,DISCOVER,944.03,USD,Airbnb,online_shopping,transfer,UK,Birmingham,False,,11,1,877,28
+TXN_e50a47bc-165,2025-12-30T17:57:50.687976,USER_0471,0633,VISA,809.14,USD,Google Play,restaurant,transfer,USA,Houston,False,,9,1,631,21
+TXN_63f65b36-d64,2025-12-30T17:57:50.897756,USER_0046,8337,DISCOVER,818.48,USD,Booking.com,gas_station,purchase,USA,Miami,False,,17,1,573,48
+TXN_68a1a467-f77,2025-12-30T17:57:51.100634,USER_0472,7473,MASTERCARD,154.32,USD,KFC,restaurant,transfer,Germany,Munich,False,,7,1,521,36
+TXN_cfbf86a9-91f,2025-12-30T17:57:51.306785,USER_0300,9890,AMEX,453.94,USD,Target,retail,transfer,UK,London,False,,20,1,845,30
+TXN_20fa3e42-1b4,2025-12-30T17:57:51.522566,USER_0417,1174,AMEX,112.22,USD,Marjane,entertainment,purchase,UAE,Sharjah,False,,22,1,2056,8
+TXN_8413e9ea-b29,2025-12-30T17:57:51.758107,USER_0011,6158,AMEX,113.28,USD,Apple Store,entertainment,purchase,UK,Liverpool,False,,15,1,1276,19
+TXN_47554d95-3a9,2025-12-30T17:57:51.964936,USER_0481,9271,DISCOVER,882.08,USD,Marjane,fashion,online_payment,UK,Manchester,False,,23,1,965,2
+TXN_e419cf1f-69a,2025-12-30T17:57:52.168134,USER_0207,6062,AMEX,113.31,USD,Booking.com,grocery,purchase,Morocco,Casablanca,False,,12,1,2912,43
+TXN_25d9f42a-f3c,2025-12-30T17:57:52.410295,USER_0095,5473,AMEX,297.96,USD,Apple Store,grocery,withdrawal,USA,Los Angeles,False,,22,1,2307,14
+TXN_21e94f85-f75,2025-12-30T17:57:52.629183,USER_0477,0566,VISA,547.33,USD,Airbnb,online_shopping,transfer,UK,Birmingham,False,,10,1,1868,33
+TXN_f604a826-b40,2025-12-30T17:57:52.832693,USER_0033,2370,AMEX,968.27,USD,Spotify,online_shopping,withdrawal,Germany,Berlin,False,,14,1,1400,32
+TXN_3d4862c3-298,2025-12-30T17:57:53.041340,USER_0129,5073,AMEX,564.13,USD,Airbnb,entertainment,withdrawal,Morocco,Fes,False,,19,1,1626,10
+TXN_48abc7de-236,2025-12-30T17:57:53.259156,USER_0022,9986,DISCOVER,444.09,USD,Google Play,online_shopping,purchase,UK,Liverpool,False,,17,1,1732,20
+TXN_b2b65c6b-0e8,2025-12-30T17:57:53.462213,USER_0488,5608,DISCOVER,863.26,USD,BP,restaurant,online_payment,USA,New York,False,,15,1,1256,29
+TXN_94c55c1d-cd0,2025-12-30T17:57:53.665776,USER_0189,4271,DISCOVER,771.74,USD,Shell,online_shopping,withdrawal,Morocco,Agadir,False,,17,1,904,23
+TXN_3e827ab9-f98,2025-12-30T17:57:53.869266,USER_0210,3334,MASTERCARD,527.66,USD,Carrefour,restaurant,purchase,Germany,Munich,False,,9,1,3601,27
+TXN_3f62ad83-56f,2025-12-30T17:57:54.082085,USER_0386,6659,VISA,966.91,USD,Starbucks,travel,purchase,UAE,Abu Dhabi,False,,15,1,2062,42
+TXN_a05f4cff-b3d,2025-12-30T17:57:54.285799,USER_0094,2736,VISA,856.77,USD,Shell,online_shopping,withdrawal,USA,Chicago,False,,14,1,1614,0
+TXN_893444f4-1fc,2025-12-30T17:57:54.489830,USER_0482,8547,VISA,35.08,USD,Shell,electronics,transfer,Spain,Madrid,False,,15,1,2741,0
+TXN_cfdefb10-1a5,2025-12-30T17:57:54.697186,USER_0030,6853,MASTERCARD,707.18,USD,KFC,retail,online_payment,France,Lyon,True,unusual_time,3,1,5,2973
+TXN_40e3fa7f-d90,2025-12-30T17:57:54.902302,USER_0281,6607,AMEX,987.45,USD,Booking.com,restaurant,withdrawal,Morocco,Casablanca,False,,23,1,2913,19
+TXN_e11eb797-dcb,2025-12-30T17:57:55.106641,USER_0305,6660,AMEX,201.73,USD,Shell,retail,withdrawal,France,Lyon,False,,9,1,835,33
+TXN_0e41a0cd-6bc,2025-12-30T17:57:55.311285,USER_0476,1415,DISCOVER,908.11,USD,Starbucks,electronics,withdrawal,UAE,Sharjah,False,,22,1,2765,46
+TXN_93a47ad9-143,2025-12-30T17:57:55.515328,USER_0367,5474,MASTERCARD,794.71,USD,Shell,online_shopping,online_payment,France,Nice,False,,20,1,343,16
+TXN_13e984a3-60f,2025-12-30T17:57:55.719578,USER_0272,3795,AMEX,870.44,USD,Shell,gas_station,transfer,UAE,Dubai,False,,21,1,1848,40
+TXN_817582c2-b8b,2025-12-30T17:57:55.922468,USER_0373,6722,MASTERCARD,498.96,USD,Marjane,fashion,purchase,France,Paris,False,,7,1,1152,18
+TXN_b8391858-fe6,2025-12-30T17:57:56.124234,USER_0427,8101,VISA,701.92,USD,BP,electronics,transfer,UAE,Abu Dhabi,False,,12,1,3298,6
+TXN_06c745fe-980,2025-12-30T17:57:56.326342,USER_0254,0983,VISA,684.64,USD,Target,retail,transfer,Germany,Berlin,False,,16,1,3127,39
+TXN_93c456c1-f8f,2025-12-30T17:57:56.529540,USER_0162,1573,AMEX,774.08,USD,Pizza Hut,online_shopping,online_payment,UAE,Abu Dhabi,False,,16,1,1333,40
+TXN_13a384c7-7c1,2025-12-30T17:57:56.732006,USER_0105,4773,DISCOVER,874.08,USD,BP,fashion,purchase,UK,Manchester,False,,23,1,1330,32
+TXN_1f9b9ff0-bf9,2025-12-30T17:57:56.936296,USER_0101,3088,MASTERCARD,534.59,USD,Expedia,restaurant,purchase,France,Marseille,False,,21,1,2020,40
+TXN_11053b48-cab,2025-12-30T17:57:57.156015,USER_0274,8777,AMEX,10.51,USD,Expedia,entertainment,transfer,Germany,Hamburg,False,,8,1,1330,21
+TXN_c658b0eb-957,2025-12-30T17:57:57.373659,USER_0405,6140,MASTERCARD,156.78,USD,Spotify,travel,purchase,France,Toulouse,False,,18,1,918,14
+TXN_1b3d7ab7-44f,2025-12-30T17:57:57.610076,USER_0497,9784,DISCOVER,997.2,USD,Google Play,restaurant,transfer,USA,Los Angeles,False,,11,1,1987,14
+TXN_da6ac92f-9d9,2025-12-30T17:57:57.908052,USER_0473,7448,DISCOVER,999.49,USD,Shell,fashion,purchase,Germany,Munich,False,,11,1,2932,0
+TXN_5566c79a-133,2025-12-30T17:57:58.188613,USER_0269,9070,VISA,712.63,USD,Afriquia,travel,purchase,USA,Chicago,False,,10,1,1777,34
+TXN_d92959b3-478,2025-12-30T17:57:58.395685,USER_0114,0105,VISA,1538.74,USD,Netflix,restaurant,withdrawal,Indonesia,Unknown,True,multiple_countries,9,1,173,1916
+TXN_7cfd46d6-58b,2025-12-30T17:57:58.857116,USER_0078,3353,AMEX,533.32,USD,Amazon,fashion,transfer,Spain,Seville,False,,10,1,2001,1
+TXN_e93944d4-9a6,2025-12-30T17:57:59.369684,USER_0217,2129,AMEX,986.3,USD,McDonalds,gas_station,purchase,UK,Birmingham,False,,20,1,682,8
+TXN_5cb1cd76-242,2025-12-30T17:57:59.688805,USER_0301,8295,AMEX,72.42,USD,KFC,fashion,withdrawal,Spain,Barcelona,False,,7,1,1281,34
+TXN_f9e38ca2-8c4,2025-12-30T17:57:59.899824,USER_0023,7150,VISA,660.56,USD,Starbucks,online_shopping,transfer,France,Lyon,False,,18,1,1831,30
+TXN_32444ad1-dae,2025-12-30T17:58:00.114469,USER_0344,2920,MASTERCARD,558.36,USD,Total,travel,withdrawal,USA,Los Angeles,False,,20,1,2025,29
+TXN_94820b1a-ff4,2025-12-30T17:58:00.325662,USER_0278,3213,VISA,871.93,USD,Pizza Hut,gas_station,online_payment,USA,Miami,False,,23,1,1425,7
+TXN_a83cf69a-6c6,2025-12-30T17:58:00.558455,USER_0422,9672,DISCOVER,857.94,USD,Amazon,entertainment,purchase,UAE,Sharjah,False,,19,1,320,10
+TXN_3ec7406d-f0e,2025-12-30T17:58:00.773984,USER_0117,0519,AMEX,227.37,USD,BP,entertainment,withdrawal,USA,Houston,False,,18,1,758,22
+TXN_96d75d00-1c6,2025-12-30T17:58:00.994985,USER_0107,8927,AMEX,106.61,USD,Total,grocery,transfer,Germany,Frankfurt,False,,13,1,1011,38
+TXN_d2daf4c8-9c1,2025-12-30T17:58:01.239663,USER_0122,4016,VISA,616.42,USD,BP,gas_station,withdrawal,UK,Birmingham,False,,18,1,2117,14
+TXN_b219e75e-06c,2025-12-30T17:58:01.466712,USER_0102,8959,VISA,828.54,USD,Shell,fashion,online_payment,UK,Liverpool,False,,18,1,2546,13
+TXN_db9ea697-31d,2025-12-30T17:58:01.672584,USER_0286,8613,AMEX,43.01,USD,Airbnb,retail,purchase,Spain,Valencia,False,,20,1,172,9
+TXN_d4833f7c-a16,2025-12-30T17:58:01.876606,USER_0013,3645,DISCOVER,834.09,USD,Carrefour,restaurant,transfer,Germany,Frankfurt,False,,22,1,2408,39
+TXN_ebf8636b-c78,2025-12-30T17:58:02.087187,USER_0199,3189,DISCOVER,951.29,USD,Expedia,electronics,transfer,UAE,Dubai,False,,19,1,1565,44
+TXN_0885ca7f-b81,2025-12-30T17:58:02.291520,USER_0270,8927,AMEX,966.48,USD,Spotify,fashion,online_payment,Morocco,Fes,False,,7,1,1942,27
+TXN_59833cbc-509,2025-12-30T17:58:02.495229,USER_0387,6152,AMEX,522.64,USD,Google Play,restaurant,transfer,UK,Liverpool,False,,8,1,2933,19
+TXN_b6d35222-5ae,2025-12-30T17:58:02.698930,USER_0085,2360,VISA,253.47,USD,Expedia,grocery,online_payment,France,Lyon,False,,8,1,626,7
+TXN_0dfb7872-45e,2025-12-30T17:58:02.902350,USER_0272,8392,VISA,195.83,USD,Google Play,gas_station,transfer,Germany,Frankfurt,False,,23,1,809,13
+TXN_d34d9a1f-307,2025-12-30T17:58:03.123382,USER_0179,1971,VISA,970.86,USD,KFC,restaurant,transfer,France,Marseille,False,,19,1,2567,4
+TXN_563eb423-e36,2025-12-30T17:58:03.333646,USER_0342,0927,AMEX,187.97,USD,KFC,entertainment,online_payment,Spain,Barcelona,False,,22,1,2451,15
+TXN_94879673-54b,2025-12-30T17:58:03.542031,USER_0179,7042,AMEX,404.37,USD,Booking.com,restaurant,withdrawal,USA,Miami,False,,19,1,2707,23
+TXN_6860cbc7-899,2025-12-30T17:58:03.745965,USER_0355,4704,VISA,205.04,USD,Amazon,travel,purchase,UK,Liverpool,False,,18,1,1302,40
+TXN_61c95bac-40f,2025-12-30T17:58:03.949365,USER_0279,9465,MASTERCARD,578.09,USD,BP,travel,online_payment,Spain,Madrid,False,,7,1,2850,46
+TXN_520d5a54-dc3,2025-12-30T17:58:04.152902,USER_0056,5365,MASTERCARD,638.1,USD,Carrefour,gas_station,online_payment,USA,Chicago,False,,17,1,962,18
+TXN_aa5eb68d-394,2025-12-30T17:58:04.356002,USER_0270,9439,DISCOVER,578.73,USD,Booking.com,grocery,purchase,UAE,Dubai,False,,8,1,2077,20
+TXN_1ea6dd96-92f,2025-12-30T17:58:04.559080,USER_0274,1767,AMEX,302.12,USD,Expedia,retail,purchase,France,Lyon,False,,18,1,611,20
+TXN_52198377-e2f,2025-12-30T17:58:04.762116,USER_0355,8154,MASTERCARD,682.83,USD,Target,gas_station,transfer,Germany,Berlin,False,,10,1,2783,4
+TXN_b25291ac-350,2025-12-30T17:58:04.965507,USER_0137,7163,AMEX,364.29,USD,Starbucks,restaurant,withdrawal,Spain,Valencia,False,,20,1,2984,46
+TXN_f711ff9b-83a,2025-12-30T17:58:05.169006,USER_0309,1384,MASTERCARD,701.55,USD,Booking.com,entertainment,transfer,UK,London,False,,15,1,2954,5
+TXN_e9de6aaf-c02,2025-12-30T17:58:05.372124,USER_0415,3318,VISA,67.12,USD,Amazon,online_shopping,purchase,Spain,Seville,False,,22,1,1347,39
+TXN_c406ba05-b00,2025-12-30T17:58:05.575387,USER_0042,7049,MASTERCARD,395.49,USD,Pizza Hut,gas_station,purchase,Spain,Barcelona,False,,9,1,2278,1
+TXN_25af2d2f-ecd,2025-12-30T17:58:05.778853,USER_0044,4465,MASTERCARD,411.81,USD,Target,fashion,withdrawal,UAE,Dubai,False,,14,1,3192,39
+TXN_570cc100-eb4,2025-12-30T17:58:05.982497,USER_0014,8735,AMEX,493.3,USD,Starbucks,fashion,transfer,Spain,Valencia,False,,15,1,1095,38
+TXN_ae04001c-7df,2025-12-30T17:58:06.188055,USER_0260,3734,AMEX,202.55,USD,Spotify,entertainment,withdrawal,Spain,Madrid,False,,12,1,209,12
+TXN_f6f4eba1-d1a,2025-12-30T17:58:06.391489,USER_0042,1498,AMEX,105.29,USD,Airbnb,entertainment,withdrawal,UK,Birmingham,False,,9,1,2315,22
+TXN_e45981cb-5ce,2025-12-30T17:58:06.595738,USER_0107,9121,MASTERCARD,797.07,USD,Google Play,entertainment,purchase,Germany,Frankfurt,False,,10,1,802,39
+TXN_d6599252-0c0,2025-12-30T17:58:06.799151,USER_0401,3267,AMEX,778.29,USD,Netflix,gas_station,transfer,Germany,Hamburg,False,,8,1,32,47
+TXN_0f45d6ad-6d2,2025-12-30T17:58:07.002328,USER_0163,8689,AMEX,64.24,USD,Marjane,electronics,transfer,Spain,Valencia,False,,10,1,768,41
+TXN_fbc1b136-f7c,2025-12-30T17:58:07.205731,USER_0251,5181,VISA,860.96,USD,Marjane,fashion,withdrawal,France,Paris,False,,20,1,1748,41
+TXN_8268066d-b5c,2025-12-30T17:58:07.408808,USER_0349,7639,DISCOVER,158.25,USD,Expedia,entertainment,transfer,France,Marseille,False,,12,1,3375,24
+TXN_e274319c-a81,2025-12-30T17:58:07.612380,USER_0409,9242,MASTERCARD,239.87,USD,KFC,entertainment,purchase,Spain,Barcelona,False,,21,1,2617,5
+TXN_5a3cd2d2-297,2025-12-30T17:58:07.815508,USER_0049,6782,DISCOVER,132.84,USD,McDonalds,grocery,withdrawal,Spain,Valencia,False,,17,1,3613,20
+TXN_77e19768-f4a,2025-12-30T17:58:08.018853,USER_0405,4379,AMEX,22.56,USD,Starbucks,fashion,transfer,UK,Liverpool,False,,15,1,1534,15
+TXN_319fa579-fad,2025-12-30T17:58:08.223181,USER_0453,2534,DISCOVER,439.5,USD,Pizza Hut,restaurant,withdrawal,Morocco,Agadir,False,,8,1,1195,49
+TXN_f4142569-d54,2025-12-30T17:58:08.428869,USER_0449,7305,MASTERCARD,207.34,USD,Google Play,restaurant,purchase,USA,Miami,False,,23,1,2439,50
+TXN_389a97ca-733,2025-12-30T17:58:08.633550,USER_0260,5211,VISA,988.13,USD,McDonalds,online_shopping,withdrawal,Morocco,Agadir,False,,11,1,162,47
+TXN_a417b871-839,2025-12-30T17:58:08.842922,USER_0334,8123,AMEX,35.14,USD,Target,gas_station,purchase,UAE,Dubai,False,,23,1,987,40
+TXN_2a28fb29-104,2025-12-30T17:58:09.050709,USER_0480,2542,DISCOVER,858.21,USD,Spotify,gas_station,withdrawal,France,Toulouse,False,,8,1,1127,30
+TXN_d7c0d52b-df8,2025-12-30T17:58:09.254086,USER_0081,4949,VISA,7786.96,USD,Total,retail,withdrawal,Germany,Frankfurt,True,high_amount,18,1,234,8530
+TXN_4074a888-ba5,2025-12-30T17:58:09.458226,USER_0174,2269,AMEX,344.42,USD,Total,electronics,transfer,UAE,Sharjah,False,,11,1,1068,34
+TXN_35161108-f14,2025-12-30T17:58:09.664446,USER_0215,7761,MASTERCARD,419.75,USD,Airbnb,gas_station,withdrawal,Morocco,Tangier,False,,8,1,211,43
+TXN_5368fc22-328,2025-12-30T17:58:09.871112,USER_0127,5022,VISA,149.37,USD,Marjane,travel,online_payment,USA,Chicago,False,,9,1,1221,15
+TXN_622e2aeb-511,2025-12-30T17:58:10.074428,USER_0399,2956,MASTERCARD,378.1,USD,Spotify,electronics,transfer,USA,New York,False,,21,1,151,33
+TXN_71db28c8-638,2025-12-30T17:58:10.278398,USER_0217,2926,MASTERCARD,842.73,USD,Amazon,restaurant,transfer,Morocco,Agadir,False,,9,1,3149,39
+TXN_264d450f-a48,2025-12-30T17:58:10.483252,USER_0427,3467,DISCOVER,524.69,USD,Walmart,electronics,transfer,Germany,Hamburg,False,,14,1,2373,27
+TXN_f9e5ef45-621,2025-12-30T17:58:10.687208,USER_0225,2858,DISCOVER,921.71,USD,KFC,electronics,withdrawal,UK,Liverpool,False,,19,1,2357,12
+TXN_07b745ab-f40,2025-12-30T17:58:10.896083,USER_0045,5743,DISCOVER,311.95,USD,BP,travel,purchase,UAE,Sharjah,False,,6,1,2182,6
+TXN_0dedfcc3-10e,2025-12-30T17:58:11.105686,USER_0219,3272,AMEX,238.16,USD,Spotify,electronics,transfer,Morocco,Tangier,False,,16,1,2793,19
+TXN_f4dd3586-65f,2025-12-30T17:58:11.309931,USER_0490,2260,AMEX,664.02,USD,BP,electronics,online_payment,USA,New York,False,,12,1,2660,36
+TXN_ee7f889b-b56,2025-12-30T17:58:11.513094,USER_0157,2697,MASTERCARD,309.61,USD,Total,entertainment,transfer,UAE,Dubai,False,,11,1,3636,13
+TXN_9d5cdf12-2d0,2025-12-30T17:58:11.718871,USER_0423,9307,VISA,606.31,USD,McDonalds,restaurant,transfer,Morocco,Marrakech,False,,18,1,1556,45
+TXN_949265f2-0af,2025-12-30T17:58:11.923576,USER_0155,6388,AMEX,2432.89,USD,McDonalds,entertainment,online_payment,China,Unknown,True,foreign_country,18,1,330,1126
+TXN_c696902b-862,2025-12-30T17:58:12.133044,USER_0401,8663,AMEX,261.81,USD,Starbucks,grocery,transfer,Germany,Berlin,False,,11,1,2391,10
+TXN_bd7cdbc0-640,2025-12-30T17:58:12.338072,USER_0443,2788,DISCOVER,752.0,USD,Amazon,restaurant,purchase,UK,Manchester,False,,10,1,2401,9
+TXN_32e15aae-634,2025-12-30T17:58:12.542772,USER_0407,7519,MASTERCARD,276.36,USD,Booking.com,electronics,purchase,Spain,Valencia,False,,9,1,1566,1
+TXN_8c5808f9-a3e,2025-12-30T17:58:12.749139,USER_0204,7136,MASTERCARD,873.18,USD,Netflix,grocery,online_payment,Morocco,Rabat,False,,8,1,89,12
+TXN_e0646596-f3c,2025-12-30T17:58:12.953644,USER_0210,2351,AMEX,295.63,USD,Target,retail,transfer,Morocco,Casablanca,False,,14,1,3074,39
+TXN_1e93ea67-ded,2025-12-30T17:58:13.162447,USER_0085,8445,VISA,125.48,USD,Carrefour,gas_station,withdrawal,UAE,Abu Dhabi,False,,20,1,1964,19
+TXN_f3869342-3ea,2025-12-30T17:58:13.382635,USER_0004,0278,VISA,567.12,USD,Afriquia,electronics,online_payment,Germany,Hamburg,False,,18,1,1579,39
+TXN_99fc6f8a-b5f,2025-12-30T17:58:13.590114,USER_0402,6057,DISCOVER,331.17,USD,Amazon,retail,transfer,UAE,Sharjah,False,,10,1,126,34
+TXN_8f353f29-598,2025-12-30T17:58:13.801997,USER_0259,2747,DISCOVER,998.63,USD,McDonalds,electronics,purchase,UK,London,False,,13,1,188,46
+TXN_c3a61804-fd1,2025-12-30T17:58:14.012144,USER_0188,1821,VISA,605.82,USD,McDonalds,online_shopping,transfer,USA,Los Angeles,False,,6,1,1379,42
+TXN_de3eb5b7-077,2025-12-30T17:58:14.217837,USER_0332,3349,MASTERCARD,830.33,USD,Afriquia,electronics,transfer,Morocco,Marrakech,False,,23,1,2615,44
+TXN_29ecd8f8-686,2025-12-30T17:58:14.423435,USER_0073,0692,VISA,550.22,USD,Spotify,grocery,online_payment,Morocco,Casablanca,False,,16,1,3567,39
+TXN_59c54e94-c6d,2025-12-30T17:58:14.626940,USER_0199,5015,MASTERCARD,682.3,USD,Target,fashion,withdrawal,France,Toulouse,False,,21,1,2756,29
+TXN_378228dc-125,2025-12-30T17:58:14.831811,USER_0248,3756,DISCOVER,800.73,USD,KFC,entertainment,withdrawal,UK,Manchester,False,,16,1,2302,19
+TXN_11385297-622,2025-12-30T17:58:15.035590,USER_0393,4766,VISA,356.17,USD,Netflix,electronics,transfer,USA,Los Angeles,False,,22,1,2873,14
+TXN_05f1fbe7-f35,2025-12-30T17:58:15.239207,USER_0118,2929,AMEX,930.74,USD,Netflix,electronics,online_payment,UAE,Sharjah,False,,15,1,2742,18
+TXN_d65ea7a2-579,2025-12-30T17:58:15.442801,USER_0190,4320,DISCOVER,117.21,USD,McDonalds,travel,online_payment,USA,Chicago,False,,11,1,390,18
+TXN_330a8de6-034,2025-12-30T17:58:15.647071,USER_0207,5472,VISA,575.98,USD,Walmart,gas_station,online_payment,Morocco,Casablanca,False,,10,1,32,42
+TXN_06c36a60-d4d,2025-12-30T17:58:15.852317,USER_0008,7315,MASTERCARD,140.61,USD,Amazon,online_shopping,online_payment,France,Marseille,False,,11,1,830,11
+TXN_de6acb67-74d,2025-12-30T17:58:16.056319,USER_0441,1741,MASTERCARD,66.07,USD,Total,gas_station,transfer,Germany,Berlin,False,,10,1,1931,14
+TXN_a83d20d8-016,2025-12-30T17:58:16.258961,USER_0427,4083,DISCOVER,472.69,USD,Afriquia,entertainment,online_payment,France,Nice,False,,20,1,240,46
+TXN_60970898-f7f,2025-12-30T17:58:16.462881,USER_0131,8145,VISA,212.57,USD,KFC,electronics,purchase,UK,Liverpool,False,,15,1,3436,24
+TXN_ba3d8b8b-1b6,2025-12-30T17:58:16.666153,USER_0001,8561,MASTERCARD,60.62,USD,Booking.com,restaurant,online_payment,UK,Birmingham,False,,19,1,2379,50
+TXN_c607c990-216,2025-12-30T17:58:16.869477,USER_0482,4019,VISA,716.28,USD,Apple Store,travel,online_payment,Spain,Seville,False,,10,1,2142,11
+TXN_57563984-b60,2025-12-30T17:58:17.074666,USER_0027,0878,MASTERCARD,441.81,USD,BP,grocery,withdrawal,UAE,Abu Dhabi,False,,17,1,1405,28
+TXN_e891473a-f9e,2025-12-30T17:58:17.278583,USER_0175,5649,MASTERCARD,855.7,USD,Afriquia,entertainment,transfer,France,Marseille,False,,17,1,3219,19
+TXN_4a1c5943-126,2025-12-30T17:58:17.486603,USER_0070,5511,VISA,231.85,USD,Total,grocery,purchase,France,Nice,False,,11,1,1650,35
+TXN_30d74cec-66d,2025-12-30T17:58:17.689640,USER_0492,7353,MASTERCARD,428.68,USD,Airbnb,gas_station,online_payment,USA,Miami,False,,21,1,1110,2
+TXN_b82b6276-edb,2025-12-30T17:58:17.895763,USER_0054,5572,MASTERCARD,1911.45,USD,Google Play,electronics,transfer,Russia,Unknown,True,foreign_country,19,1,283,6751
+TXN_16f61435-462,2025-12-30T17:58:18.098606,USER_0323,6465,AMEX,360.48,USD,Pizza Hut,electronics,purchase,USA,Chicago,False,,12,1,2194,11
+TXN_31a54bfa-ad1,2025-12-30T17:58:18.302805,USER_0415,8147,AMEX,24096.5,USD,BP,travel,purchase,UK,Manchester,True,high_amount,14,1,197,7424
+TXN_32632f86-689,2025-12-30T17:58:18.505987,USER_0329,2662,VISA,571.31,USD,Starbucks,fashion,purchase,Germany,Berlin,False,,15,1,2882,37
+TXN_c932a0c1-4fd,2025-12-30T17:58:18.709910,USER_0168,4375,VISA,2957.42,USD,Amazon,travel,withdrawal,China,Unknown,True,foreign_country,18,1,314,4482
+TXN_b68ffbfb-ea8,2025-12-30T17:58:18.916282,USER_0492,8883,AMEX,171.56,USD,Apple Store,electronics,withdrawal,UAE,Abu Dhabi,False,,18,1,1295,9
+TXN_af6a79cf-668,2025-12-30T17:58:19.119134,USER_0386,9794,AMEX,452.08,USD,Airbnb,entertainment,online_payment,France,Toulouse,False,,11,1,1419,14
+TXN_4f727f03-6e7,2025-12-30T17:58:19.323425,USER_0350,0523,DISCOVER,197.63,USD,Expedia,grocery,withdrawal,Morocco,Rabat,False,,13,1,963,35
+TXN_168961de-cde,2025-12-30T17:58:19.526714,USER_0177,3239,DISCOVER,170.6,USD,Marjane,gas_station,online_payment,Spain,Madrid,False,,13,1,2926,11
+TXN_95843ce9-3cc,2025-12-30T17:58:19.931283,USER_0177,0008,DISCOVER,488.3,USD,Spotify,gas_station,purchase,France,Paris,False,,19,1,3400,10
+TXN_f2bf8242-bb8,2025-12-30T17:58:21.030211,USER_0080,3214,MASTERCARD,603.02,USD,Marjane,travel,purchase,Germany,Munich,False,,11,1,3340,39
+TXN_27b682fd-f7e,2025-12-30T17:58:21.253708,USER_0093,5207,DISCOVER,650.59,USD,KFC,online_shopping,transfer,UK,Birmingham,False,,10,1,2691,14
+TXN_93a6de70-651,2025-12-30T17:58:21.463395,USER_0398,2017,AMEX,602.87,USD,Netflix,fashion,online_payment,Germany,Munich,False,,17,1,278,26
+TXN_89003fff-67a,2025-12-30T17:58:21.699700,USER_0117,4844,VISA,431.35,USD,Airbnb,retail,withdrawal,UK,Manchester,False,,10,1,1013,35
+TXN_17e9b600-b63,2025-12-30T17:58:22.072300,USER_0086,2834,MASTERCARD,37.92,USD,Expedia,entertainment,purchase,USA,Houston,False,,14,1,1978,34
+TXN_f0611e2f-f97,2025-12-30T17:58:22.302466,USER_0232,8760,DISCOVER,556.15,USD,Walmart,gas_station,transfer,France,Paris,False,,17,1,2028,16
+TXN_e3aecacc-c02,2025-12-30T17:58:22.517778,USER_0081,3529,AMEX,906.44,USD,Amazon,electronics,purchase,France,Toulouse,False,,12,1,3060,26
+TXN_e9bb49b7-e91,2025-12-30T17:58:22.761963,USER_0021,1816,DISCOVER,609.6,USD,McDonalds,entertainment,online_payment,UAE,Sharjah,False,,17,1,820,35
+TXN_1e6e0bbe-f63,2025-12-30T17:58:23.027446,USER_0454,7713,VISA,413.93,USD,Carrefour,gas_station,purchase,UAE,Sharjah,False,,7,1,1982,11
+TXN_fcc8da70-638,2025-12-30T17:58:23.286455,USER_0332,0355,VISA,669.6,USD,Booking.com,gas_station,purchase,Spain,Madrid,False,,6,1,2876,3
+TXN_c0a388c1-f31,2025-12-30T17:58:23.547680,USER_0414,9658,MASTERCARD,280.93,USD,Shell,online_shopping,transfer,France,Marseille,False,,20,1,1836,2
+TXN_e4c32a55-3e3,2025-12-30T17:58:23.783227,USER_0063,4940,AMEX,726.73,USD,Amazon,gas_station,withdrawal,France,Nice,False,,22,1,1643,18
+TXN_0cb7dd06-ced,2025-12-30T17:58:23.993540,USER_0477,8437,VISA,122.12,USD,Pizza Hut,electronics,online_payment,UK,Manchester,False,,23,1,501,40
+TXN_a3070d0b-f4d,2025-12-30T17:58:24.210034,USER_0037,6261,MASTERCARD,176.74,USD,Afriquia,fashion,transfer,Spain,Seville,False,,8,1,1224,39
+TXN_ffaf4d7c-9bd,2025-12-30T17:58:24.413276,USER_0388,7885,DISCOVER,372.95,USD,Netflix,fashion,transfer,USA,Miami,False,,21,1,2634,50
+TXN_a2fc9f7a-277,2025-12-30T17:58:24.616448,USER_0141,5131,VISA,141.89,USD,Netflix,fashion,purchase,UAE,Sharjah,False,,6,1,887,43
+TXN_56f973d2-b51,2025-12-30T17:58:24.820966,USER_0054,2785,DISCOVER,216.79,USD,KFC,fashion,transfer,Morocco,Tangier,False,,15,1,2249,29
+TXN_b6b0ad6e-49d,2025-12-30T17:58:25.027830,USER_0457,5176,VISA,446.2,USD,Total,travel,transfer,France,Nice,False,,11,1,3390,3
+TXN_8226534b-4de,2025-12-30T17:58:25.432173,USER_0471,5149,MASTERCARD,869.81,USD,Amazon,retail,online_payment,France,Lyon,False,,15,1,1269,2
+TXN_a47cc3fb-da2,2025-12-30T17:58:25.636911,USER_0141,6300,DISCOVER,995.3,USD,Afriquia,online_shopping,transfer,Morocco,Tangier,False,,18,1,1008,47
+TXN_ef4f7529-d88,2025-12-30T17:58:25.840350,USER_0130,8759,MASTERCARD,120.58,USD,Marjane,grocery,purchase,Morocco,Casablanca,False,,6,1,2741,23
+TXN_f7ff36f1-3a6,2025-12-30T17:58:26.046050,USER_0135,6770,AMEX,535.56,USD,Netflix,retail,transfer,UAE,Abu Dhabi,False,,15,1,387,32
+TXN_b368c91d-13b,2025-12-30T17:58:26.250469,USER_0406,9314,AMEX,500.37,USD,Marjane,electronics,withdrawal,Germany,Hamburg,False,,6,1,319,14
+TXN_5d7d6ade-be9,2025-12-30T17:58:26.455105,USER_0446,9801,AMEX,141.2,USD,BP,travel,online_payment,Germany,Munich,False,,11,1,3033,50
+TXN_14c3e956-e1d,2025-12-30T17:58:26.658689,USER_0337,0506,DISCOVER,390.75,USD,Starbucks,grocery,purchase,UK,Manchester,False,,12,1,526,3
+TXN_59794d05-169,2025-12-30T17:58:26.862063,USER_0460,5134,MASTERCARD,184.48,USD,McDonalds,entertainment,purchase,USA,Los Angeles,False,,20,1,3010,3
+TXN_a0aac0a9-616,2025-12-30T17:58:27.067763,USER_0205,0734,DISCOVER,479.21,USD,Airbnb,fashion,purchase,Morocco,Rabat,False,,9,1,913,46
+TXN_18147c40-8db,2025-12-30T17:58:27.273326,USER_0044,4944,MASTERCARD,595.74,USD,Shell,entertainment,purchase,USA,Los Angeles,False,,6,1,2258,28
+TXN_20bb2297-52d,2025-12-30T17:58:27.492621,USER_0323,4620,MASTERCARD,824.68,USD,Target,entertainment,transfer,Germany,Berlin,False,,14,1,2157,38
+TXN_d63bda37-022,2025-12-30T17:58:27.710514,USER_0268,1361,DISCOVER,363.31,USD,Shell,gas_station,transfer,Morocco,Casablanca,False,,14,1,3611,22
+TXN_3ef2b8a0-110,2025-12-30T17:58:27.932519,USER_0109,5419,VISA,324.71,USD,Carrefour,online_shopping,transfer,Germany,Berlin,False,,22,1,3487,28
+TXN_70d6acbe-9b6,2025-12-30T17:58:28.196192,USER_0301,8227,AMEX,625.68,USD,Afriquia,retail,purchase,UK,London,False,,13,1,62,21
+TXN_ae1b63f7-1f9,2025-12-30T17:58:28.409472,USER_0193,0186,MASTERCARD,1148.63,USD,Pizza Hut,entertainment,transfer,Spain,Barcelona,True,rapid_succession,19,1,99,8264
+TXN_82a4da63-5b6,2025-12-30T17:58:28.616985,USER_0056,0904,AMEX,595.72,USD,Carrefour,fashion,online_payment,Germany,Hamburg,False,,16,1,470,21
+TXN_c0876b98-cca,2025-12-30T17:58:28.827343,USER_0234,5752,MASTERCARD,38.35,USD,Marjane,travel,purchase,UAE,Sharjah,False,,13,1,3609,40
+TXN_3d9fa170-172,2025-12-30T17:58:29.033081,USER_0168,9139,DISCOVER,772.49,USD,Afriquia,restaurant,purchase,Germany,Hamburg,False,,9,1,3501,43
+TXN_77550ca3-6a3,2025-12-30T17:58:29.243308,USER_0429,3041,MASTERCARD,660.63,USD,Booking.com,gas_station,transfer,Morocco,Tangier,False,,22,1,1454,6
+TXN_a98585e0-80d,2025-12-30T17:58:29.466411,USER_0417,2016,VISA,83.54,USD,Airbnb,electronics,withdrawal,Spain,Valencia,False,,6,1,2087,40
+TXN_8c163fbf-945,2025-12-30T17:58:29.674872,USER_0447,7864,DISCOVER,620.44,USD,Netflix,entertainment,transfer,Spain,Seville,False,,20,1,755,32
+TXN_e18e3244-004,2025-12-30T17:58:29.926850,USER_0014,6948,AMEX,926.65,USD,Google Play,travel,online_payment,Spain,Madrid,False,,9,1,3035,48
+TXN_39341d57-8c0,2025-12-30T17:58:30.974032,USER_0321,6096,VISA,945.93,USD,Starbucks,gas_station,online_payment,USA,Chicago,False,,7,1,696,41
+TXN_e2934a12-7ed,2025-12-30T17:58:31.179191,USER_0086,7057,MASTERCARD,733.51,USD,Google Play,gas_station,withdrawal,France,Toulouse,False,,19,1,3288,32
+TXN_c74292bb-209,2025-12-30T17:58:31.382430,USER_0019,3270,MASTERCARD,14.97,USD,Marjane,gas_station,withdrawal,UAE,Abu Dhabi,False,,8,1,394,33
+TXN_f3333757-fcf,2025-12-30T17:58:31.588956,USER_0261,3860,DISCOVER,667.65,USD,Netflix,travel,online_payment,Morocco,Casablanca,False,,16,1,3348,34
+TXN_7c530fe0-fc6,2025-12-30T17:58:31.794930,USER_0226,9093,MASTERCARD,769.73,USD,McDonalds,electronics,purchase,Morocco,Casablanca,False,,18,1,2344,24
+TXN_ab561aa4-07d,2025-12-30T17:58:32.006874,USER_0409,7955,MASTERCARD,634.3,USD,McDonalds,travel,withdrawal,France,Marseille,False,,23,1,2084,17
+TXN_6e4e6b9e-d15,2025-12-30T17:58:32.220636,USER_0301,4334,AMEX,477.88,USD,Marjane,fashion,online_payment,Spain,Valencia,False,,6,1,681,30
+TXN_a52223f5-7f1,2025-12-30T17:58:32.428048,USER_0471,7051,AMEX,111.86,USD,Marjane,grocery,withdrawal,UAE,Sharjah,False,,23,1,448,47
+TXN_e84706f2-6d2,2025-12-30T17:58:32.634064,USER_0099,0894,VISA,738.35,USD,Afriquia,gas_station,online_payment,USA,New York,False,,14,1,1131,4
+TXN_5e2b29bc-0d7,2025-12-30T17:58:32.838444,USER_0258,4516,AMEX,1941.36,USD,Booking.com,travel,transfer,UAE,Abu Dhabi,True,unusual_time,1,1,347,2421
+TXN_a736c5ed-3c4,2025-12-30T17:58:33.041726,USER_0021,3329,DISCOVER,999.76,USD,Apple Store,entertainment,purchase,UAE,Sharjah,False,,15,1,2811,50
+TXN_c74e9ca4-9bb,2025-12-30T17:58:33.245965,USER_0352,5888,VISA,792.21,USD,McDonalds,retail,withdrawal,Morocco,Rabat,False,,16,1,1061,36
+TXN_1bc55c33-4b4,2025-12-30T17:58:33.449221,USER_0188,6808,MASTERCARD,418.17,USD,Afriquia,travel,online_payment,Morocco,Fes,False,,12,1,3086,5
+TXN_efe88af3-340,2025-12-30T17:58:33.652861,USER_0141,3214,MASTERCARD,842.44,USD,KFC,retail,withdrawal,Germany,Munich,False,,21,1,3372,40
+TXN_ca42b979-9df,2025-12-30T17:58:33.857190,USER_0448,4134,DISCOVER,789.84,USD,Carrefour,restaurant,online_payment,Germany,Hamburg,False,,19,1,3377,35
+TXN_fc231b92-153,2025-12-30T17:58:34.065262,USER_0370,5875,AMEX,984.54,USD,Total,travel,transfer,USA,Houston,False,,21,1,3345,38
+TXN_20b45e33-f67,2025-12-30T17:58:34.334805,USER_0186,7158,AMEX,678.42,USD,Google Play,gas_station,online_payment,UK,Birmingham,False,,9,1,81,39
+TXN_81b03f31-7de,2025-12-30T17:58:34.713428,USER_0347,2671,AMEX,711.65,USD,BP,gas_station,online_payment,Germany,Hamburg,False,,20,1,2239,34
+TXN_7452b1f5-c77,2025-12-30T17:58:34.957378,USER_0330,9441,MASTERCARD,722.35,USD,Starbucks,travel,purchase,France,Paris,False,,16,1,3296,38
+TXN_a1607d2f-fa5,2025-12-30T17:58:35.263770,USER_0063,7034,VISA,404.9,USD,Carrefour,gas_station,online_payment,USA,New York,False,,22,1,1727,21
+TXN_f99f3d4f-2f4,2025-12-30T17:58:35.495635,USER_0426,2440,MASTERCARD,613.41,USD,Shell,retail,online_payment,USA,Chicago,False,,17,1,494,39
+TXN_226b1ba3-c07,2025-12-30T17:58:35.726666,USER_0312,3591,AMEX,604.83,USD,Booking.com,restaurant,online_payment,UAE,Sharjah,False,,9,1,2733,8
+TXN_9722f713-eda,2025-12-30T17:58:36.008571,USER_0237,5735,MASTERCARD,438.24,USD,Google Play,entertainment,purchase,UK,Liverpool,False,,11,1,1812,42
+TXN_03647dd8-cd1,2025-12-30T17:58:36.261905,USER_0456,4806,DISCOVER,147.85,USD,Expedia,entertainment,online_payment,UAE,Sharjah,False,,21,1,2618,49
+TXN_e7b15631-141,2025-12-30T17:58:36.482902,USER_0125,0617,VISA,244.54,USD,Netflix,restaurant,withdrawal,UK,Manchester,False,,18,1,3386,37
+TXN_247e54bc-41e,2025-12-30T17:58:36.686125,USER_0478,5535,VISA,310.78,USD,Pizza Hut,fashion,withdrawal,UK,Birmingham,False,,18,1,192,30
+TXN_e4bfc9a4-262,2025-12-30T17:58:36.890281,USER_0030,9522,AMEX,2317.07,USD,Booking.com,electronics,withdrawal,China,Unknown,True,foreign_country,21,1,225,9630
+TXN_d2348fcc-16c,2025-12-30T17:58:37.095028,USER_0029,9512,VISA,812.85,USD,Google Play,entertainment,online_payment,Spain,Madrid,False,,20,1,2686,38
+TXN_bb356228-684,2025-12-30T17:58:37.306640,USER_0116,6398,DISCOVER,767.22,USD,BP,retail,transfer,France,Toulouse,False,,17,1,920,37
+TXN_1e722e35-a5a,2025-12-30T17:58:37.513767,USER_0054,5406,AMEX,514.93,USD,Carrefour,online_shopping,online_payment,USA,Miami,False,,22,1,633,1
+TXN_cfd9e1a1-446,2025-12-30T17:58:37.725120,USER_0492,0794,MASTERCARD,568.1,USD,Carrefour,entertainment,transfer,Germany,Berlin,False,,9,1,1841,12
+TXN_7c7d6f88-ab2,2025-12-30T17:58:37.928618,USER_0413,5704,VISA,170.21,USD,Pizza Hut,electronics,purchase,UK,London,False,,20,1,480,3
+TXN_8e059acc-f5e,2025-12-30T17:58:38.132175,USER_0395,9628,VISA,359.17,USD,Spotify,retail,transfer,Germany,Munich,False,,21,1,2050,30
+TXN_59997072-634,2025-12-30T17:58:38.336578,USER_0499,2430,MASTERCARD,374.16,USD,KFC,gas_station,online_payment,Germany,Munich,False,,19,1,2087,38
+TXN_42b94690-506,2025-12-30T17:58:38.543731,USER_0213,0428,AMEX,49.55,USD,Booking.com,online_shopping,withdrawal,Germany,Frankfurt,False,,8,1,741,9
+TXN_b3776406-21c,2025-12-30T17:58:38.752001,USER_0224,1584,MASTERCARD,624.94,USD,Booking.com,restaurant,withdrawal,UK,Birmingham,True,rapid_succession,12,1,208,7482
+TXN_23ad074c-9dc,2025-12-30T17:58:38.964906,USER_0333,0307,MASTERCARD,501.88,USD,Total,entertainment,purchase,France,Nice,False,,6,1,2696,44
+TXN_312125f1-6c2,2025-12-30T17:58:39.183316,USER_0039,7355,VISA,952.26,USD,Amazon,restaurant,transfer,UAE,Abu Dhabi,False,,13,1,3335,34
+TXN_3b620f19-d3b,2025-12-30T17:58:39.418145,USER_0489,9841,DISCOVER,287.72,USD,Expedia,grocery,withdrawal,UK,Birmingham,False,,17,1,1963,34
+TXN_038ac56b-eaf,2025-12-30T17:58:39.782123,USER_0360,1320,DISCOVER,110.58,USD,Afriquia,online_shopping,withdrawal,USA,Miami,False,,21,1,1743,36
+TXN_59724377-b5b,2025-12-30T17:58:40.013718,USER_0371,8334,MASTERCARD,376.55,USD,Afriquia,gas_station,transfer,UK,Liverpool,False,,9,1,1422,7
+TXN_1c801e6b-b9b,2025-12-30T17:58:40.224285,USER_0088,7880,DISCOVER,55.38,USD,Google Play,retail,purchase,UAE,Dubai,False,,21,1,1175,17
+TXN_71db7600-d13,2025-12-30T17:58:40.437407,USER_0159,7335,MASTERCARD,665.48,USD,KFC,restaurant,purchase,UAE,Abu Dhabi,False,,17,1,815,22
+TXN_fda617f3-a38,2025-12-30T17:58:40.644872,USER_0427,8355,AMEX,750.82,USD,Google Play,grocery,withdrawal,Morocco,Fes,False,,17,1,2370,20
+TXN_ca97127b-720,2025-12-30T17:58:40.855577,USER_0142,2365,AMEX,768.66,USD,Google Play,gas_station,purchase,Spain,Madrid,False,,8,1,1132,42
+TXN_44325767-ab0,2025-12-30T17:58:41.063632,USER_0460,8434,AMEX,1003.24,USD,Afriquia,online_shopping,online_payment,China,Unknown,True,foreign_country,7,1,14,8682
+TXN_0dcdf6c0-8e3,2025-12-30T17:58:41.292747,USER_0431,5925,VISA,373.9,USD,KFC,online_shopping,withdrawal,Germany,Berlin,False,,15,1,1643,29
+TXN_2add492d-7d0,2025-12-30T17:58:41.498128,USER_0344,3678,AMEX,905.39,USD,Walmart,restaurant,withdrawal,Morocco,Agadir,False,,13,1,3618,4
+TXN_26af9dd5-ca5,2025-12-30T17:58:41.701858,USER_0255,7436,MASTERCARD,307.78,USD,Shell,restaurant,withdrawal,Germany,Munich,False,,19,1,1449,10
+TXN_7a248c08-123,2025-12-30T17:58:41.913888,USER_0386,9661,DISCOVER,261.17,USD,Netflix,gas_station,withdrawal,France,Toulouse,False,,16,1,1352,25
+TXN_98b74e4a-e1b,2025-12-30T17:58:42.118395,USER_0209,5291,DISCOVER,606.15,USD,Google Play,online_shopping,transfer,Spain,Madrid,False,,6,1,261,4
+TXN_460c7344-08e,2025-12-30T17:58:42.333352,USER_0071,4607,DISCOVER,225.26,USD,Carrefour,fashion,online_payment,UK,Liverpool,False,,8,1,3306,19
+TXN_09ccf7e1-916,2025-12-30T17:58:42.539021,USER_0303,0760,VISA,991.22,USD,KFC,entertainment,withdrawal,UK,London,False,,13,1,308,44
+TXN_46cd9cf4-7b4,2025-12-30T17:58:42.753950,USER_0255,2496,DISCOVER,595.54,USD,Pizza Hut,electronics,online_payment,UK,Manchester,False,,18,1,3365,2
+TXN_39ef5f3d-f48,2025-12-30T17:58:42.959649,USER_0311,1016,VISA,972.37,USD,Starbucks,travel,withdrawal,USA,Miami,False,,13,1,1132,7
+TXN_c7d64aa2-668,2025-12-30T17:58:43.182625,USER_0086,3859,MASTERCARD,65.24,USD,KFC,restaurant,online_payment,Germany,Munich,False,,21,1,689,6
+TXN_e846b2f7-d24,2025-12-30T17:58:43.395419,USER_0090,0445,DISCOVER,107.7,USD,Amazon,travel,online_payment,Morocco,Casablanca,False,,6,1,3428,48
+TXN_15d7045b-64a,2025-12-30T17:58:43.609708,USER_0415,5882,MASTERCARD,390.49,USD,Carrefour,restaurant,withdrawal,USA,Chicago,False,,14,1,469,23
+TXN_25222008-abd,2025-12-30T17:58:43.813113,USER_0450,4151,AMEX,657.05,USD,Google Play,grocery,purchase,Germany,Hamburg,False,,16,1,2949,4
+TXN_ee2fe0ef-22e,2025-12-30T17:58:44.016405,USER_0001,8116,MASTERCARD,9545.43,USD,Airbnb,restaurant,transfer,Morocco,Casablanca,True,high_amount,16,1,280,3206
+TXN_a6d7c0dc-5f0,2025-12-30T17:58:44.219938,USER_0190,3271,MASTERCARD,110.03,USD,Walmart,fashion,purchase,Morocco,Marrakech,False,,12,1,1910,12
+TXN_52c0d9c9-f43,2025-12-30T17:58:44.424593,USER_0494,0539,DISCOVER,713.23,USD,BP,retail,purchase,UK,Birmingham,False,,9,1,200,16
+TXN_328bbda4-26c,2025-12-30T17:58:44.630176,USER_0381,5739,AMEX,259.04,USD,Booking.com,gas_station,purchase,Germany,Munich,False,,8,1,3249,43
+TXN_872d373a-8be,2025-12-30T17:58:44.833408,USER_0082,5966,AMEX,635.0,USD,Marjane,grocery,online_payment,UK,London,False,,15,1,1907,3
+TXN_3e72b5fd-5a8,2025-12-30T17:58:45.036717,USER_0132,3167,DISCOVER,580.53,USD,Walmart,fashion,transfer,UAE,Sharjah,False,,22,1,609,19
+TXN_ac0b98bf-e16,2025-12-30T17:58:45.255417,USER_0286,6639,VISA,887.05,USD,Target,gas_station,transfer,Germany,Berlin,False,,15,1,299,43
+TXN_1eb848cd-f85,2025-12-30T17:58:45.472394,USER_0448,3246,AMEX,172.23,USD,Carrefour,online_shopping,online_payment,France,Marseille,False,,15,1,263,25
+TXN_8999b6dc-e6f,2025-12-30T17:58:45.698110,USER_0406,3747,MASTERCARD,245.42,USD,Expedia,grocery,online_payment,Morocco,Agadir,False,,22,1,949,9
+TXN_381d44d4-63a,2025-12-30T17:58:45.943492,USER_0111,9758,VISA,362.95,USD,Expedia,grocery,transfer,UAE,Abu Dhabi,False,,23,1,1212,34
+TXN_cf8e0365-a95,2025-12-30T17:58:46.146713,USER_0110,6237,DISCOVER,204.01,USD,Shell,entertainment,transfer,USA,Los Angeles,False,,12,1,1626,27
+TXN_65006fdc-99f,2025-12-30T17:58:46.350333,USER_0360,8170,VISA,490.5,USD,KFC,online_shopping,online_payment,France,Lyon,False,,22,1,318,15
+TXN_608af7dd-3da,2025-12-30T17:58:46.554088,USER_0340,9653,VISA,203.96,USD,Total,entertainment,transfer,UK,Manchester,False,,20,1,566,24
+TXN_a0ff8220-21f,2025-12-30T17:58:46.757304,USER_0020,9750,VISA,264.91,USD,Airbnb,electronics,withdrawal,Morocco,Agadir,False,,18,1,961,37
+TXN_ba2743d3-e63,2025-12-30T17:58:46.962744,USER_0447,5427,VISA,648.95,USD,McDonalds,gas_station,withdrawal,UAE,Sharjah,False,,6,1,2098,33
+TXN_f8ef19e0-ce4,2025-12-30T17:58:47.169409,USER_0456,5649,MASTERCARD,583.01,USD,KFC,fashion,purchase,Spain,Madrid,True,rapid_succession,7,1,128,5017
+TXN_d633d495-9be,2025-12-30T17:58:47.379113,USER_0027,9497,DISCOVER,956.2,USD,Afriquia,travel,transfer,Morocco,Agadir,False,,22,1,1671,32
+TXN_7b1d9196-532,2025-12-30T17:58:47.592400,USER_0176,5090,VISA,600.56,USD,Booking.com,travel,withdrawal,France,Paris,False,,10,1,273,26
+TXN_f8cd7740-773,2025-12-30T17:58:47.801842,USER_0062,7627,AMEX,900.25,USD,Amazon,gas_station,online_payment,Spain,Seville,False,,21,1,3315,38
+TXN_60f1c3d4-8df,2025-12-30T17:58:48.018622,USER_0145,0211,MASTERCARD,233.71,USD,McDonalds,gas_station,transfer,UAE,Abu Dhabi,False,,13,1,2341,40
+TXN_fa486dda-e95,2025-12-30T17:58:48.226570,USER_0298,1202,MASTERCARD,551.04,USD,Walmart,restaurant,purchase,USA,Miami,False,,9,1,3437,50
+TXN_0c9ecd83-549,2025-12-30T17:58:48.444330,USER_0358,4523,AMEX,173.36,USD,Target,restaurant,withdrawal,UAE,Abu Dhabi,False,,12,1,2061,46
+TXN_df446d9c-36b,2025-12-30T17:58:48.663957,USER_0099,5912,AMEX,5178.9,USD,McDonalds,entertainment,online_payment,France,Marseille,True,high_amount,22,1,299,6960
+TXN_17fe4a9d-4f5,2025-12-30T17:58:48.887569,USER_0192,0459,AMEX,605.04,USD,Airbnb,online_shopping,purchase,USA,Los Angeles,False,,17,1,3338,18
+TXN_4b1c9670-3e4,2025-12-30T17:58:49.101053,USER_0336,0122,AMEX,102.84,USD,BP,electronics,withdrawal,Morocco,Marrakech,False,,10,1,1215,23
+TXN_b131a95b-f46,2025-12-30T17:58:49.306475,USER_0408,3104,VISA,329.65,USD,Carrefour,travel,online_payment,UK,Manchester,False,,9,1,2153,27
+TXN_b2301740-961,2025-12-30T17:58:49.516242,USER_0452,5088,DISCOVER,818.13,USD,Google Play,retail,transfer,USA,Chicago,False,,23,1,2346,8
+TXN_ab5db87e-3a0,2025-12-30T17:58:49.719713,USER_0400,7476,DISCOVER,947.7,USD,McDonalds,electronics,withdrawal,Morocco,Agadir,False,,12,1,832,30
+TXN_ce1dd381-dbc,2025-12-30T17:58:49.923149,USER_0106,9123,VISA,493.18,USD,Spotify,travel,transfer,France,Toulouse,False,,9,1,1714,37
+TXN_dba9df74-ddb,2025-12-30T17:58:50.127658,USER_0253,6932,MASTERCARD,43.22,USD,Google Play,online_shopping,withdrawal,Spain,Barcelona,False,,17,1,76,29
+TXN_86fc7fb4-210,2025-12-30T17:58:50.332931,USER_0060,1919,AMEX,764.8,USD,Marjane,electronics,purchase,France,Paris,False,,18,1,1580,17
+TXN_062e4794-4ed,2025-12-30T17:58:50.536291,USER_0169,4999,AMEX,196.22,USD,McDonalds,gas_station,purchase,UAE,Sharjah,False,,9,1,2904,28
+TXN_de66e148-2cb,2025-12-30T17:58:50.739369,USER_0393,0671,VISA,924.59,USD,Starbucks,electronics,online_payment,USA,Los Angeles,False,,7,1,570,6
+TXN_9270f2d2-36c,2025-12-30T17:58:50.944159,USER_0401,2272,MASTERCARD,85.02,USD,KFC,fashion,withdrawal,UK,Manchester,False,,13,1,1672,37
+TXN_063ed323-640,2025-12-30T17:58:51.149314,USER_0230,2743,AMEX,108.2,USD,Google Play,restaurant,purchase,France,Nice,False,,21,1,138,15
+TXN_81c3ee7d-8c4,2025-12-30T17:58:51.352998,USER_0199,0637,AMEX,701.12,USD,McDonalds,online_shopping,withdrawal,UAE,Sharjah,False,,21,1,505,21
+TXN_736baa66-641,2025-12-30T17:58:51.558776,USER_0234,5627,DISCOVER,179.08,USD,Pizza Hut,online_shopping,online_payment,UAE,Abu Dhabi,False,,13,1,2145,1
+TXN_263301d2-785,2025-12-30T17:58:51.766650,USER_0149,2332,AMEX,1381.29,USD,Amazon,restaurant,withdrawal,USA,Los Angeles,True,unusual_time,3,1,314,3819
+TXN_b21d4148-8fe,2025-12-30T17:58:51.976497,USER_0342,8147,VISA,787.12,USD,Marjane,online_shopping,purchase,France,Toulouse,False,,18,1,493,17
+TXN_3cddbc8e-457,2025-12-30T17:58:52.180470,USER_0365,3114,MASTERCARD,958.55,USD,KFC,grocery,purchase,Spain,Valencia,False,,9,1,405,46
+TXN_c0f117e9-065,2025-12-30T17:58:52.388158,USER_0148,8709,VISA,622.6,USD,Amazon,fashion,withdrawal,UK,Manchester,False,,18,1,2979,35
+TXN_156231c5-ea7,2025-12-30T17:58:52.618819,USER_0182,7149,VISA,2139.93,USD,Apple Store,retail,transfer,UK,London,True,unusual_time,5,1,345,9270
+TXN_6cc25c9a-dad,2025-12-30T17:58:53.111750,USER_0417,0255,DISCOVER,403.31,USD,Booking.com,restaurant,online_payment,Morocco,Agadir,False,,8,1,2315,13
+TXN_f79ab180-c7d,2025-12-30T17:58:53.328303,USER_0116,4303,VISA,310.82,USD,Spotify,entertainment,purchase,Morocco,Rabat,False,,23,1,659,23
+TXN_d09536be-4ce,2025-12-30T17:58:53.531599,USER_0374,9339,AMEX,835.42,USD,Walmart,grocery,withdrawal,France,Nice,False,,15,1,3199,23
+TXN_522b57c7-57c,2025-12-30T17:58:53.735839,USER_0496,9666,DISCOVER,410.9,USD,Apple Store,travel,withdrawal,Morocco,Agadir,False,,6,1,3175,7
+TXN_ba9c006f-2cb,2025-12-30T17:58:53.940969,USER_0255,8208,VISA,72.46,USD,Pizza Hut,travel,purchase,UAE,Sharjah,False,,9,1,2283,37
+TXN_db535175-84e,2025-12-30T17:58:54.144702,USER_0056,0070,AMEX,174.73,USD,BP,entertainment,transfer,France,Lyon,False,,23,1,963,39
+TXN_d494030a-31f,2025-12-30T17:58:54.348764,USER_0075,1568,MASTERCARD,2196.84,USD,Expedia,gas_station,withdrawal,China,Unknown,True,foreign_country,18,1,37,4977
+TXN_fbc1a558-7ec,2025-12-30T17:58:54.555717,USER_0280,0070,VISA,732.86,USD,Pizza Hut,restaurant,transfer,France,Marseille,False,,6,1,87,20
+TXN_747b3385-f05,2025-12-30T17:58:54.771886,USER_0062,1784,DISCOVER,903.39,USD,Target,online_shopping,online_payment,UAE,Sharjah,False,,17,1,3212,5
+TXN_02a8eeae-6ff,2025-12-30T17:58:54.982129,USER_0253,8841,DISCOVER,122.85,USD,Pizza Hut,travel,online_payment,USA,Chicago,False,,14,1,393,16
+TXN_03e64d8e-b45,2025-12-30T17:58:55.204683,USER_0228,1852,MASTERCARD,944.54,USD,Google Play,travel,withdrawal,USA,Houston,False,,16,1,3437,6
+TXN_ca9ec0fe-b57,2025-12-30T17:58:55.452588,USER_0366,9608,VISA,435.69,USD,Spotify,electronics,withdrawal,UAE,Dubai,False,,16,1,3015,36
+TXN_fcfbab73-c09,2025-12-30T17:58:55.659308,USER_0049,4074,MASTERCARD,798.99,USD,McDonalds,fashion,transfer,USA,Miami,False,,14,1,3113,11
+TXN_5d861313-dfd,2025-12-30T17:58:55.871246,USER_0136,6608,VISA,1029.54,USD,Carrefour,fashion,withdrawal,Germany,Frankfurt,True,rapid_succession,15,1,176,9911
+TXN_97bfbfc8-97e,2025-12-30T17:58:56.078130,USER_0145,6896,VISA,1185.73,USD,Shell,entertainment,withdrawal,UK,London,True,rapid_succession,12,1,149,7018
+TXN_21d855fc-1b5,2025-12-30T17:58:56.295942,USER_0425,7475,DISCOVER,855.36,USD,KFC,electronics,online_payment,Spain,Barcelona,False,,16,1,2436,14
+TXN_8481c9b9-7b6,2025-12-30T17:58:56.499513,USER_0451,5644,MASTERCARD,295.7,USD,Marjane,fashion,withdrawal,Spain,Barcelona,False,,21,1,3534,4
+TXN_814a5103-765,2025-12-30T17:58:56.706661,USER_0070,3852,DISCOVER,532.2,USD,BP,travel,transfer,Morocco,Rabat,False,,10,1,2487,27
+TXN_de1aab62-3d5,2025-12-30T17:58:56.916566,USER_0282,0434,MASTERCARD,481.29,USD,Total,fashion,transfer,UK,Liverpool,False,,12,1,1927,17
+TXN_d35395cb-9dd,2025-12-30T17:58:57.122383,USER_0007,1730,AMEX,186.19,USD,Spotify,entertainment,withdrawal,Germany,Munich,False,,7,1,3291,43
+TXN_240c37cc-c7b,2025-12-30T17:58:57.331857,USER_0120,1805,MASTERCARD,356.43,USD,Pizza Hut,entertainment,purchase,USA,New York,False,,19,1,3565,14
+TXN_9b1419d4-20f,2025-12-30T17:58:57.541649,USER_0244,7001,DISCOVER,109.53,USD,Booking.com,restaurant,online_payment,Spain,Seville,False,,15,1,3592,43
+TXN_8258d3ed-fba,2025-12-30T17:58:57.750277,USER_0238,6898,AMEX,41.8,USD,Walmart,grocery,online_payment,Spain,Madrid,False,,20,1,1868,23
+TXN_ee9625e3-372,2025-12-30T17:58:57.970592,USER_0335,1611,AMEX,838.35,USD,Afriquia,retail,withdrawal,USA,Los Angeles,False,,10,1,122,49
+TXN_089cdd8e-dbe,2025-12-30T17:58:58.183963,USER_0040,5417,MASTERCARD,397.72,USD,Airbnb,online_shopping,withdrawal,UK,Manchester,False,,11,1,1437,24
+TXN_67a85f97-857,2025-12-30T17:58:58.389151,USER_0347,9832,DISCOVER,813.08,USD,Expedia,grocery,online_payment,Spain,Madrid,False,,14,1,1907,11
+TXN_aac6b9a7-516,2025-12-30T17:58:58.615506,USER_0059,7437,VISA,748.36,USD,McDonalds,grocery,withdrawal,UAE,Dubai,False,,13,1,955,45
+TXN_92c6e4ff-e5a,2025-12-30T17:58:58.902343,USER_0018,2647,VISA,995.34,USD,Total,fashion,purchase,USA,Chicago,False,,23,1,1480,28
+TXN_0adc2135-069,2025-12-30T17:58:59.421358,USER_0010,4713,AMEX,57.15,USD,Afriquia,gas_station,withdrawal,UK,London,False,,18,1,3548,1
+TXN_22f369ce-7eb,2025-12-30T17:58:59.901061,USER_0438,5639,DISCOVER,943.02,USD,Target,online_shopping,purchase,Germany,Munich,False,,15,1,3521,17
+TXN_3aad5f48-3d3,2025-12-30T17:59:00.219381,USER_0434,3386,DISCOVER,114.24,USD,Carrefour,restaurant,online_payment,Morocco,Tangier,False,,8,1,3560,43
+TXN_cc434a29-d7f,2025-12-30T17:59:00.441547,USER_0151,6641,VISA,26.92,USD,Pizza Hut,grocery,transfer,Spain,Madrid,False,,18,1,1688,11
+TXN_0d8b6676-72e,2025-12-30T17:59:00.652986,USER_0379,3341,MASTERCARD,278.98,USD,Marjane,online_shopping,withdrawal,France,Paris,False,,18,1,2601,16
+TXN_388fa6ba-46b,2025-12-30T17:59:00.893788,USER_0176,8748,VISA,803.31,USD,Expedia,retail,transfer,Morocco,Fes,False,,13,1,3466,13
+TXN_e2561e84-6d5,2025-12-30T17:59:01.109405,USER_0472,9890,VISA,427.05,USD,Pizza Hut,online_shopping,online_payment,France,Nice,False,,20,1,1563,48
+TXN_0073fe5b-f53,2025-12-30T17:59:01.313292,USER_0407,5534,MASTERCARD,953.97,USD,Marjane,restaurant,transfer,Germany,Hamburg,False,,14,1,141,16
+TXN_bd40971c-9cc,2025-12-30T17:59:01.526113,USER_0251,0971,MASTERCARD,182.73,USD,Marjane,entertainment,purchase,Germany,Frankfurt,False,,10,1,773,16
+TXN_81e0a81b-b35,2025-12-30T17:59:01.730833,USER_0139,2099,AMEX,903.92,USD,Booking.com,retail,online_payment,Spain,Valencia,False,,12,1,485,32
+TXN_5b60c6c3-c3b,2025-12-30T17:59:01.938685,USER_0054,8917,VISA,304.48,USD,Afriquia,online_shopping,purchase,Spain,Valencia,False,,11,1,3227,24
+TXN_8352d80c-6cf,2025-12-30T17:59:02.155328,USER_0152,8293,DISCOVER,236.06,USD,Spotify,retail,online_payment,Morocco,Agadir,False,,16,1,2285,21
+TXN_858c9207-c74,2025-12-30T17:59:02.359415,USER_0443,7175,MASTERCARD,880.75,USD,Booking.com,grocery,withdrawal,UAE,Sharjah,False,,15,1,3179,28
+TXN_65f3b781-2e0,2025-12-30T17:59:02.588485,USER_0465,0441,AMEX,933.44,USD,Netflix,electronics,online_payment,USA,Miami,False,,7,1,1343,20
+TXN_062c1932-7c7,2025-12-30T17:59:02.825083,USER_0139,5422,MASTERCARD,233.95,USD,Expedia,grocery,online_payment,Germany,Hamburg,False,,10,1,2013,36
+TXN_062dce51-b98,2025-12-30T17:59:03.036838,USER_0165,6093,AMEX,718.1,USD,Starbucks,restaurant,online_payment,UK,Liverpool,False,,6,1,3610,27
+TXN_e37c8d46-f09,2025-12-30T17:59:03.248590,USER_0398,3675,MASTERCARD,203.75,USD,Carrefour,retail,purchase,UAE,Abu Dhabi,False,,9,1,1474,49
+TXN_02ef89e8-8a1,2025-12-30T17:59:03.457899,USER_0318,9326,DISCOVER,325.25,USD,Carrefour,retail,withdrawal,Morocco,Fes,False,,13,1,1667,33
+TXN_1a8f86e8-43c,2025-12-30T17:59:03.664614,USER_0485,9991,VISA,36.36,USD,Spotify,entertainment,withdrawal,UK,Liverpool,False,,16,1,2926,49
+TXN_6af8a4b8-6f5,2025-12-30T17:59:03.873159,USER_0069,7934,VISA,515.67,USD,Starbucks,entertainment,online_payment,USA,New York,False,,12,1,1744,2
+TXN_bcdebbae-3b6,2025-12-30T17:59:04.078154,USER_0265,8672,AMEX,172.16,USD,Marjane,restaurant,purchase,Spain,Barcelona,False,,16,1,2244,49
+TXN_80900f57-4b5,2025-12-30T17:59:04.285974,USER_0449,5429,VISA,618.85,USD,Booking.com,electronics,transfer,Morocco,Fes,False,,18,1,647,17
+TXN_a28603e2-815,2025-12-30T17:59:04.517945,USER_0442,2673,MASTERCARD,1119.38,USD,Walmart,gas_station,purchase,USA,New York,True,unusual_time,3,1,10,6601
+TXN_33a93a78-8f5,2025-12-30T17:59:04.728736,USER_0273,5116,MASTERCARD,2807.18,USD,Spotify,gas_station,transfer,Russia,Unknown,True,foreign_country,23,1,249,4287
+TXN_6399330a-a07,2025-12-30T17:59:04.960819,USER_0145,8786,VISA,674.39,USD,BP,restaurant,transfer,UAE,Sharjah,False,,6,1,1121,10
+TXN_196d4ba3-0cf,2025-12-30T17:59:05.168264,USER_0382,0945,DISCOVER,911.03,USD,Shell,retail,online_payment,UK,Manchester,False,,10,1,3258,38
+TXN_2a1006f1-18f,2025-12-30T17:59:05.374024,USER_0495,3567,MASTERCARD,987.11,USD,Carrefour,grocery,transfer,UK,Manchester,False,,6,1,3299,25
+TXN_2f54743e-d31,2025-12-30T17:59:05.576868,USER_0295,6079,DISCOVER,232.44,USD,Booking.com,retail,withdrawal,UK,London,False,,16,1,2395,12
+TXN_11823ced-1ff,2025-12-30T17:59:05.782373,USER_0155,3974,VISA,826.45,USD,Apple Store,grocery,withdrawal,UK,Birmingham,False,,11,1,1640,15
+TXN_843ed691-156,2025-12-30T17:59:05.985465,USER_0475,6563,AMEX,924.13,USD,McDonalds,fashion,purchase,Spain,Madrid,False,,8,1,2396,3
+TXN_a0cf3460-47d,2025-12-30T17:59:06.206130,USER_0409,1382,VISA,826.61,USD,Booking.com,travel,online_payment,Germany,Berlin,False,,9,1,3439,20
+TXN_4e62b252-c2d,2025-12-30T17:59:06.427115,USER_0388,6751,MASTERCARD,237.21,USD,Expedia,grocery,online_payment,Germany,Hamburg,False,,14,1,2653,14
+TXN_c6d88e57-2f5,2025-12-30T17:59:06.630656,USER_0227,5089,DISCOVER,651.89,USD,Afriquia,online_shopping,purchase,France,Toulouse,False,,23,1,1151,38
+TXN_b08024af-f01,2025-12-30T17:59:06.836359,USER_0029,8635,VISA,349.23,USD,Airbnb,retail,purchase,Spain,Barcelona,False,,19,1,1406,39
+TXN_15682b8d-4a1,2025-12-30T17:59:07.057574,USER_0096,9362,AMEX,650.93,USD,Shell,grocery,purchase,USA,Houston,False,,23,1,3492,23
+TXN_df8b6323-7d4,2025-12-30T17:59:07.263314,USER_0084,3220,VISA,25.83,USD,Walmart,grocery,online_payment,France,Toulouse,False,,11,1,1147,31
+TXN_bd810e6b-678,2025-12-30T17:59:07.468254,USER_0322,2234,DISCOVER,241.75,USD,Walmart,electronics,transfer,Germany,Hamburg,False,,8,1,2044,38
+TXN_95ec60ba-bab,2025-12-30T17:59:07.681673,USER_0032,3474,DISCOVER,249.09,USD,Amazon,restaurant,transfer,Spain,Barcelona,False,,13,1,3075,13
+TXN_fe8b8837-32a,2025-12-30T17:59:07.888550,USER_0127,6196,DISCOVER,861.51,USD,Google Play,entertainment,withdrawal,Germany,Hamburg,False,,16,1,2630,4
+TXN_b978364e-cf0,2025-12-30T17:59:08.113907,USER_0321,1411,AMEX,1987.69,USD,Google Play,entertainment,transfer,Unknown,Unknown,True,foreign_country,21,1,99,3065
+TXN_8e0d9567-ff5,2025-12-30T17:59:08.318052,USER_0455,8763,AMEX,558.74,USD,Booking.com,grocery,withdrawal,France,Toulouse,False,,13,1,3165,7
+TXN_0b3d56a9-7d9,2025-12-30T17:59:08.526853,USER_0356,9438,MASTERCARD,449.66,USD,Shell,online_shopping,online_payment,Morocco,Fes,False,,13,1,93,46
+TXN_3e6f3e06-db1,2025-12-30T17:59:08.738892,USER_0413,5624,AMEX,727.55,USD,Amazon,grocery,withdrawal,Morocco,Marrakech,False,,8,1,2553,8
+TXN_7dd02400-f9f,2025-12-30T17:59:08.943385,USER_0082,9103,DISCOVER,858.21,USD,Apple Store,online_shopping,online_payment,UK,Manchester,False,,9,1,1277,17
+TXN_0dd95ab4-eb6,2025-12-30T17:59:09.148799,USER_0194,1939,AMEX,251.18,USD,Amazon,online_shopping,online_payment,Germany,Berlin,False,,21,1,3129,47
+TXN_bad7fdfe-35a,2025-12-30T17:59:09.352097,USER_0490,1755,MASTERCARD,878.25,USD,Google Play,online_shopping,online_payment,Spain,Valencia,False,,18,1,3201,22
+TXN_e0cc60c2-18c,2025-12-30T17:59:09.564754,USER_0276,5219,MASTERCARD,645.62,USD,Target,travel,withdrawal,UAE,Sharjah,False,,18,1,674,34
+TXN_3b03d85d-f16,2025-12-30T17:59:09.768881,USER_0260,5466,DISCOVER,80.93,USD,Amazon,retail,online_payment,Morocco,Marrakech,False,,22,1,1282,2
+TXN_5fba1259-3ba,2025-12-30T17:59:09.999185,USER_0049,7389,MASTERCARD,790.73,USD,KFC,grocery,online_payment,USA,New York,False,,11,1,2964,39
+TXN_e3f77341-827,2025-12-30T17:59:10.834854,USER_0215,5868,DISCOVER,831.32,USD,Amazon,fashion,withdrawal,France,Marseille,False,,23,1,2637,33
+TXN_5d19b9b4-b42,2025-12-30T17:59:11.045473,USER_0465,6496,DISCOVER,296.21,USD,KFC,restaurant,withdrawal,USA,New York,False,,23,1,2802,42
+TXN_aa456920-a19,2025-12-30T17:59:11.249362,USER_0114,6111,DISCOVER,355.58,USD,McDonalds,retail,purchase,Spain,Valencia,False,,6,1,2940,9
+TXN_6dc3f5d8-f7e,2025-12-30T17:59:11.456270,USER_0334,1479,VISA,125.63,USD,Walmart,restaurant,transfer,France,Nice,False,,11,1,1095,32
+TXN_4d8f9775-d84,2025-12-30T17:59:11.684897,USER_0005,5935,MASTERCARD,249.29,USD,McDonalds,gas_station,withdrawal,UAE,Abu Dhabi,False,,18,1,2240,26
+TXN_3c33771d-f88,2025-12-30T17:59:11.900840,USER_0233,9269,VISA,127.35,USD,Netflix,gas_station,transfer,France,Lyon,False,,8,1,3621,25
+TXN_8ad9e041-ccb,2025-12-30T17:59:12.120282,USER_0266,9604,AMEX,855.81,USD,Marjane,retail,online_payment,USA,Houston,False,,12,1,2110,40
+TXN_270ca3dc-23d,2025-12-30T17:59:12.342255,USER_0274,5312,VISA,788.81,USD,McDonalds,fashion,online_payment,Morocco,Fes,False,,15,1,2678,3
+TXN_9d9e6336-bf6,2025-12-30T17:59:12.545291,USER_0415,2198,MASTERCARD,832.3,USD,Carrefour,online_shopping,transfer,USA,Los Angeles,False,,20,1,3181,34
+TXN_991fd352-180,2025-12-30T17:59:12.750854,USER_0180,9083,VISA,954.47,USD,McDonalds,gas_station,withdrawal,Morocco,Casablanca,False,,13,1,1785,9
+TXN_f03297ae-e14,2025-12-30T17:59:12.954212,USER_0353,8122,VISA,427.7,USD,Afriquia,gas_station,online_payment,USA,Miami,False,,12,1,3026,3
+TXN_2165a00f-a44,2025-12-30T17:59:13.170150,USER_0376,7974,VISA,63.46,USD,Amazon,restaurant,transfer,France,Paris,False,,11,1,1084,39
+TXN_9bb23573-a35,2025-12-30T17:59:13.387217,USER_0184,5795,DISCOVER,591.22,USD,Expedia,retail,transfer,UK,Liverpool,False,,8,1,1321,15
+TXN_becb1bfc-a39,2025-12-30T17:59:13.602627,USER_0267,0079,VISA,115.74,USD,Walmart,entertainment,transfer,France,Paris,False,,7,1,1610,28
+TXN_4aabc154-9d4,2025-12-30T17:59:13.818011,USER_0466,2373,DISCOVER,825.79,USD,Google Play,online_shopping,transfer,France,Paris,False,,23,1,1545,17
+TXN_d9d3d238-030,2025-12-30T17:59:14.056213,USER_0278,3464,MASTERCARD,66.47,USD,Marjane,restaurant,purchase,USA,Chicago,False,,11,1,1150,50
+TXN_fca840da-989,2025-12-30T17:59:14.259627,USER_0401,9612,VISA,530.2,USD,Google Play,electronics,withdrawal,Spain,Barcelona,False,,16,1,2188,24
+TXN_91bede0e-609,2025-12-30T17:59:14.467636,USER_0332,4950,DISCOVER,625.63,USD,Apple Store,online_shopping,online_payment,Spain,Seville,False,,18,1,865,5
+TXN_d512af52-56f,2025-12-30T17:59:14.693121,USER_0239,7423,AMEX,603.96,USD,Shell,entertainment,purchase,UAE,Dubai,False,,18,1,2697,0
+TXN_d6246db5-0fa,2025-12-30T17:59:14.902981,USER_0151,9344,DISCOVER,20972.68,USD,Target,entertainment,online_payment,France,Lyon,True,high_amount,21,1,58,9863
+TXN_9c496e79-316,2025-12-30T17:59:15.110451,USER_0371,9944,AMEX,783.95,USD,Spotify,grocery,transfer,Germany,Frankfurt,False,,16,1,1044,41
+TXN_2c9fcbbf-eb3,2025-12-30T17:59:15.314023,USER_0216,9249,MASTERCARD,940.33,USD,Marjane,electronics,online_payment,USA,Houston,False,,13,1,971,46
+TXN_e8942ecf-bac,2025-12-30T17:59:15.517452,USER_0163,7403,VISA,192.62,USD,Amazon,fashion,withdrawal,UAE,Dubai,False,,9,1,1058,35
+TXN_2532cd13-98e,2025-12-30T17:59:15.721968,USER_0023,5489,VISA,222.99,USD,BP,travel,withdrawal,UAE,Dubai,False,,18,1,831,44
+TXN_38f1c2a5-98e,2025-12-30T17:59:15.925929,USER_0422,4598,MASTERCARD,987.31,USD,Booking.com,online_shopping,online_payment,Morocco,Marrakech,False,,12,1,2072,36
+TXN_c05614e2-1bf,2025-12-30T17:59:16.131606,USER_0356,6730,MASTERCARD,521.31,USD,McDonalds,retail,purchase,Morocco,Tangier,False,,19,1,441,7
+TXN_0532cd2f-248,2025-12-30T17:59:16.334704,USER_0015,6430,DISCOVER,752.54,USD,Afriquia,travel,purchase,Spain,Seville,False,,22,1,2805,33
+TXN_29446f30-398,2025-12-30T17:59:16.539669,USER_0344,9914,MASTERCARD,884.45,USD,Apple Store,gas_station,online_payment,UAE,Dubai,False,,19,1,3241,12
+TXN_0cb5af4a-00c,2025-12-30T17:59:16.745008,USER_0407,0517,VISA,123.16,USD,Airbnb,fashion,transfer,France,Lyon,False,,17,1,999,13
+TXN_69e96f1e-e0f,2025-12-30T17:59:16.948706,USER_0487,0125,VISA,419.54,USD,Total,gas_station,transfer,UK,Birmingham,False,,22,1,49,14
+TXN_66d26fc9-933,2025-12-30T17:59:17.151818,USER_0362,0016,AMEX,193.25,USD,Amazon,restaurant,purchase,UAE,Abu Dhabi,False,,21,1,523,18
+TXN_6bcec5cf-aad,2025-12-30T17:59:17.357552,USER_0336,4070,AMEX,585.16,USD,Starbucks,travel,online_payment,UK,Birmingham,False,,20,1,425,9
+TXN_8d97c0c8-02c,2025-12-30T17:59:17.561060,USER_0102,3081,MASTERCARD,791.39,USD,Walmart,travel,purchase,USA,Los Angeles,True,rapid_succession,15,1,97,7593
+TXN_d09f0940-8c5,2025-12-30T17:59:17.783867,USER_0323,4034,VISA,1830.09,USD,Netflix,grocery,withdrawal,China,Unknown,True,foreign_country,8,1,227,6129
+TXN_37819878-dcb,2025-12-30T17:59:17.996563,USER_0114,5872,MASTERCARD,684.97,USD,Total,retail,purchase,UK,Manchester,False,,9,1,94,24
+TXN_41373f53-32e,2025-12-30T17:59:18.222065,USER_0118,2004,AMEX,116.6,USD,Spotify,restaurant,withdrawal,Spain,Madrid,False,,7,1,1570,18
+TXN_fc852cab-5ee,2025-12-30T17:59:18.440812,USER_0045,5384,DISCOVER,828.19,USD,Walmart,online_shopping,transfer,Germany,Frankfurt,False,,21,1,257,18
+TXN_3c42c690-e7b,2025-12-30T17:59:18.691712,USER_0143,0063,VISA,90.96,USD,KFC,electronics,withdrawal,Germany,Hamburg,False,,23,1,1624,48
+TXN_4e5b0723-c12,2025-12-30T17:59:19.081647,USER_0030,2398,MASTERCARD,321.76,USD,Shell,restaurant,transfer,France,Marseille,False,,8,1,882,17
+TXN_7fa6f0fb-fc3,2025-12-30T17:59:19.709999,USER_0022,1178,DISCOVER,650.62,USD,Target,restaurant,withdrawal,Spain,Barcelona,False,,21,1,59,43
+TXN_ef3bedfd-e87,2025-12-30T17:59:20.030836,USER_0378,2672,VISA,549.49,USD,Expedia,travel,transfer,Germany,Frankfurt,False,,20,1,2964,41
+TXN_020bc8db-d72,2025-12-30T17:59:20.236803,USER_0279,1099,AMEX,417.43,USD,Carrefour,entertainment,purchase,Spain,Madrid,False,,12,1,359,28
+TXN_db45741c-321,2025-12-30T17:59:20.440143,USER_0116,6974,AMEX,505.43,USD,KFC,gas_station,transfer,UAE,Dubai,False,,10,1,1499,21
+TXN_7b02f581-4c0,2025-12-30T17:59:20.646038,USER_0138,4697,VISA,998.5,USD,Amazon,restaurant,purchase,UAE,Abu Dhabi,False,,18,1,1420,5
+TXN_5f90766a-fa8,2025-12-30T17:59:20.855871,USER_0309,0675,VISA,201.06,USD,Amazon,travel,transfer,UK,Birmingham,False,,6,1,1977,14
+TXN_f2fd1b60-6e9,2025-12-30T17:59:21.065473,USER_0361,1212,VISA,921.43,USD,Google Play,fashion,withdrawal,USA,New York,False,,10,1,1439,46
+TXN_276d3152-e4d,2025-12-30T17:59:21.272696,USER_0406,8956,VISA,215.78,USD,Expedia,entertainment,purchase,USA,New York,False,,8,1,1302,20
+TXN_36093dac-65d,2025-12-30T17:59:21.479997,USER_0278,1840,DISCOVER,188.99,USD,Total,entertainment,purchase,UAE,Dubai,False,,14,1,3345,46
+TXN_3bdc902d-64a,2025-12-30T17:59:21.682972,USER_0102,4288,MASTERCARD,749.28,USD,Expedia,fashion,purchase,France,Paris,False,,17,1,942,24
+TXN_cfdb3194-052,2025-12-30T17:59:21.887563,USER_0320,6700,MASTERCARD,853.02,USD,Expedia,travel,transfer,Spain,Madrid,False,,15,1,2480,42
+TXN_5944e983-404,2025-12-30T17:59:22.122433,USER_0340,6959,VISA,38.06,USD,Total,grocery,withdrawal,Spain,Seville,False,,8,1,943,43
+TXN_4264d908-114,2025-12-30T17:59:22.331957,USER_0494,8567,DISCOVER,1353.35,USD,Walmart,gas_station,purchase,Brazil,Unknown,True,multiple_countries,8,1,88,2820
+TXN_bd8a4eb7-51a,2025-12-30T17:59:22.536163,USER_0453,1499,AMEX,631.69,USD,McDonalds,gas_station,transfer,USA,Los Angeles,False,,22,1,3247,27
+TXN_ff6e9b32-a02,2025-12-30T17:59:22.752544,USER_0199,9901,MASTERCARD,13.09,USD,Netflix,restaurant,online_payment,UK,Manchester,False,,11,1,2407,2
+TXN_77a90226-b60,2025-12-30T17:59:22.961234,USER_0230,3956,AMEX,972.65,USD,Spotify,grocery,online_payment,Germany,Munich,False,,19,1,1399,13
+TXN_cf41300c-fac,2025-12-30T17:59:23.166764,USER_0414,3317,AMEX,948.65,USD,Marjane,retail,withdrawal,UK,Liverpool,False,,14,1,2242,6
+TXN_75188b0c-db0,2025-12-30T17:59:23.370446,USER_0333,0178,AMEX,751.83,USD,Expedia,entertainment,online_payment,UK,London,False,,7,1,484,37
+TXN_b72b9366-2e5,2025-12-30T17:59:23.573971,USER_0315,0097,MASTERCARD,316.23,USD,Amazon,restaurant,withdrawal,UAE,Dubai,False,,18,1,97,33
+TXN_5aba6745-075,2025-12-30T17:59:23.778830,USER_0285,6559,MASTERCARD,474.71,USD,Spotify,retail,purchase,UK,London,False,,7,1,1142,47
+TXN_0541fbe9-0a8,2025-12-30T17:59:23.982078,USER_0332,0269,AMEX,615.06,USD,Pizza Hut,restaurant,transfer,UK,Liverpool,False,,22,1,3433,5
+TXN_e27c3e97-e77,2025-12-30T17:59:24.188056,USER_0057,1262,VISA,70.0,USD,Airbnb,gas_station,purchase,Spain,Seville,False,,15,1,2549,17
+TXN_e95d1630-f83,2025-12-30T17:59:24.398309,USER_0021,7338,DISCOVER,696.09,USD,Marjane,travel,transfer,Germany,Munich,False,,13,1,1581,43
+TXN_2f259ed9-ea9,2025-12-30T17:59:24.620232,USER_0120,9044,VISA,200.25,USD,McDonalds,online_shopping,withdrawal,UK,Liverpool,False,,9,1,2629,11
+TXN_3b682e78-b33,2025-12-30T17:59:24.827856,USER_0135,6904,MASTERCARD,301.65,USD,Pizza Hut,electronics,online_payment,Germany,Frankfurt,False,,13,1,3135,44
+TXN_966d6da4-06e,2025-12-30T17:59:25.040565,USER_0178,9738,DISCOVER,172.07,USD,Booking.com,gas_station,online_payment,Morocco,Casablanca,False,,10,1,1246,30
+TXN_19ee8d73-2b8,2025-12-30T17:59:25.244724,USER_0158,4409,AMEX,119.64,USD,Netflix,fashion,online_payment,Spain,Barcelona,False,,17,1,801,24
+TXN_99615ed2-3f5,2025-12-30T17:59:25.452779,USER_0466,0329,DISCOVER,945.9,USD,BP,entertainment,withdrawal,Spain,Seville,False,,22,1,934,8
+TXN_8acc900e-2fb,2025-12-30T17:59:25.740242,USER_0044,8910,MASTERCARD,950.31,USD,Apple Store,restaurant,online_payment,UAE,Abu Dhabi,False,,13,1,3240,3
+TXN_e094c182-fb0,2025-12-30T17:59:25.943783,USER_0086,8057,VISA,144.6,USD,McDonalds,gas_station,withdrawal,Morocco,Casablanca,False,,20,1,2114,47
+TXN_d10b39b8-677,2025-12-30T17:59:26.148830,USER_0449,1466,VISA,462.95,USD,Airbnb,gas_station,withdrawal,Morocco,Rabat,False,,18,1,1796,18
+TXN_fadd2d7c-d9d,2025-12-30T17:59:26.355206,USER_0220,5955,MASTERCARD,217.85,USD,Expedia,electronics,purchase,France,Paris,False,,20,1,3244,22
+TXN_d1365278-c67,2025-12-30T17:59:26.559126,USER_0051,4836,VISA,468.23,USD,Total,fashion,online_payment,Morocco,Agadir,False,,17,1,2859,28
+TXN_82f1a61d-922,2025-12-30T17:59:26.769198,USER_0282,1085,VISA,740.04,USD,KFC,restaurant,purchase,Morocco,Marrakech,False,,14,1,3336,16
+TXN_43c7d897-af2,2025-12-30T17:59:26.973296,USER_0114,4689,VISA,216.65,USD,Target,restaurant,online_payment,UK,Manchester,False,,8,1,2921,35
+TXN_f8746191-260,2025-12-30T17:59:27.178269,USER_0378,6480,VISA,808.36,USD,Afriquia,gas_station,purchase,Spain,Madrid,False,,15,1,3392,19
+TXN_52ea7e71-39a,2025-12-30T17:59:27.380877,USER_0391,3653,VISA,1004.75,USD,Apple Store,electronics,transfer,Unknown,Unknown,True,foreign_country,21,1,332,7465
+TXN_290fbaf6-9f6,2025-12-30T17:59:27.584339,USER_0068,2345,AMEX,521.78,USD,Expedia,fashion,transfer,France,Nice,False,,9,1,638,37
+TXN_0321c851-c00,2025-12-30T17:59:27.787263,USER_0060,2430,VISA,458.81,USD,Total,gas_station,withdrawal,France,Lyon,False,,20,1,1146,34
+TXN_2fda8e12-ca0,2025-12-30T17:59:27.990374,USER_0281,7255,MASTERCARD,1799.64,USD,Pizza Hut,travel,withdrawal,China,Unknown,True,foreign_country,10,1,269,3535
+TXN_1847081e-30a,2025-12-30T17:59:28.194518,USER_0493,0462,AMEX,173.91,USD,Marjane,grocery,transfer,Germany,Frankfurt,False,,12,1,2617,36
+TXN_b69f9f8b-2fd,2025-12-30T17:59:28.463892,USER_0217,3118,MASTERCARD,845.82,USD,KFC,grocery,withdrawal,France,Nice,False,,17,1,448,31
+TXN_47231b7e-098,2025-12-30T17:59:28.708590,USER_0415,8535,VISA,392.26,USD,Pizza Hut,restaurant,online_payment,Spain,Seville,False,,13,1,694,35
+TXN_af69c5f1-4cc,2025-12-30T17:59:28.961152,USER_0014,5859,MASTERCARD,992.67,USD,McDonalds,fashion,withdrawal,USA,New York,False,,15,1,3543,16
+TXN_0e7fde79-3d6,2025-12-30T17:59:29.258024,USER_0268,5536,AMEX,857.42,USD,KFC,fashion,withdrawal,France,Marseille,False,,23,1,3025,23
+TXN_a4d2b4de-39d,2025-12-30T17:59:29.462470,USER_0425,4268,AMEX,368.15,USD,Carrefour,gas_station,online_payment,USA,New York,False,,12,1,609,28
+TXN_e7c42e22-0c4,2025-12-30T17:59:29.680833,USER_0428,8139,MASTERCARD,851.76,USD,Walmart,retail,online_payment,France,Paris,False,,21,1,3085,19
+TXN_1ce419e7-275,2025-12-30T17:59:29.888299,USER_0165,9577,MASTERCARD,110.13,USD,KFC,gas_station,withdrawal,Spain,Seville,False,,18,1,1612,4
+TXN_9c2a67a9-a38,2025-12-30T17:59:30.099125,USER_0201,4899,DISCOVER,830.14,USD,Walmart,gas_station,withdrawal,UAE,Dubai,False,,23,1,1251,11
+TXN_4d8095e5-b8e,2025-12-30T17:59:30.303547,USER_0334,0222,DISCOVER,922.48,USD,Total,entertainment,transfer,Spain,Seville,False,,7,1,1853,9
+TXN_062827c3-ea4,2025-12-30T17:59:30.509015,USER_0187,0617,VISA,46.75,USD,Target,fashion,online_payment,France,Nice,False,,13,1,3063,15
+TXN_59db6e4d-a35,2025-12-30T17:59:30.715921,USER_0495,7333,MASTERCARD,135.31,USD,Amazon,travel,transfer,France,Toulouse,False,,7,1,1427,48
+TXN_7b34f14b-b7a,2025-12-30T17:59:30.948708,USER_0169,8810,VISA,430.93,USD,Marjane,fashion,purchase,Germany,Berlin,False,,6,1,3493,50
+TXN_9079043e-b70,2025-12-30T17:59:31.160596,USER_0289,8607,VISA,887.36,USD,Pizza Hut,grocery,purchase,UK,Liverpool,False,,19,1,3582,21
+TXN_60dd0abd-6f2,2025-12-30T17:59:31.377320,USER_0070,4465,DISCOVER,115.4,USD,Expedia,entertainment,purchase,UK,London,False,,10,1,1686,10
+TXN_2bdcc1e6-748,2025-12-30T17:59:31.588202,USER_0144,9425,MASTERCARD,461.65,USD,Google Play,retail,withdrawal,UAE,Abu Dhabi,False,,22,1,3091,17
+TXN_bf71b82d-cbe,2025-12-30T17:59:31.803226,USER_0324,5840,MASTERCARD,809.14,USD,Airbnb,electronics,purchase,USA,Los Angeles,False,,20,1,3579,30
+TXN_4f404e83-61a,2025-12-30T17:59:32.052248,USER_0315,2434,DISCOVER,861.89,USD,KFC,grocery,transfer,UK,London,False,,6,1,483,30
+TXN_31844171-cc5,2025-12-30T17:59:32.257120,USER_0243,4071,MASTERCARD,742.59,USD,Carrefour,grocery,withdrawal,Morocco,Tangier,False,,17,1,1186,3
+TXN_ad09dce0-636,2025-12-30T17:59:32.478962,USER_0097,5396,VISA,473.9,USD,Airbnb,travel,online_payment,USA,Los Angeles,False,,11,1,2578,6
+TXN_007d7583-16c,2025-12-30T17:59:32.686965,USER_0476,9445,MASTERCARD,197.99,USD,Shell,restaurant,online_payment,UK,Liverpool,False,,9,1,1267,35
+TXN_10a87e8a-028,2025-12-30T17:59:33.712938,USER_0494,4582,VISA,465.54,USD,Starbucks,entertainment,transfer,UK,Manchester,False,,8,1,2585,14
+TXN_ddd7e2c6-57a,2025-12-30T17:59:33.915924,USER_0400,2705,VISA,162.0,USD,Airbnb,restaurant,online_payment,UK,London,False,,23,1,1687,17
+TXN_6deb529c-f88,2025-12-30T17:59:34.120633,USER_0031,3953,MASTERCARD,489.51,USD,Total,entertainment,transfer,Morocco,Marrakech,False,,15,1,2110,21
+TXN_7ad1a759-0fc,2025-12-30T17:59:34.328115,USER_0292,1771,MASTERCARD,52.63,USD,Airbnb,restaurant,online_payment,UAE,Sharjah,False,,18,1,2691,35
+TXN_336336a2-cf9,2025-12-30T17:59:34.533443,USER_0450,6927,VISA,457.08,USD,Netflix,grocery,withdrawal,Germany,Munich,False,,17,1,3240,1
+TXN_c2ca304a-eed,2025-12-30T17:59:34.741249,USER_0066,1115,MASTERCARD,2914.72,USD,Target,gas_station,purchase,Spain,Madrid,True,unusual_time,4,1,166,9212
+TXN_625412d9-be6,2025-12-30T17:59:34.945048,USER_0293,4348,VISA,340.44,USD,Shell,travel,transfer,USA,New York,False,,12,1,3522,10
+TXN_7cafc799-864,2025-12-30T17:59:35.149714,USER_0349,4991,DISCOVER,959.79,USD,Expedia,fashion,withdrawal,Morocco,Tangier,False,,16,1,229,20
+TXN_78a9eeb2-138,2025-12-30T17:59:35.354244,USER_0103,6722,MASTERCARD,553.19,USD,Carrefour,online_shopping,online_payment,USA,Los Angeles,False,,21,1,1914,27
+TXN_03482f29-e25,2025-12-30T17:59:35.560211,USER_0290,2289,VISA,369.0,USD,Marjane,fashion,purchase,Spain,Seville,False,,9,1,148,34
+TXN_e0900442-013,2025-12-30T17:59:35.764702,USER_0072,7350,MASTERCARD,1090.92,USD,Apple Store,travel,transfer,Russia,Unknown,True,foreign_country,8,1,231,6378
+TXN_35bb4547-e34,2025-12-30T17:59:35.970119,USER_0084,9691,VISA,829.65,USD,Shell,entertainment,transfer,UK,London,False,,12,1,301,5
+TXN_d0fbfaa8-457,2025-12-30T17:59:36.177160,USER_0164,8308,DISCOVER,447.74,USD,Walmart,online_shopping,purchase,UK,Birmingham,False,,20,1,3078,31
+TXN_f4a72f12-cbd,2025-12-30T17:59:36.392972,USER_0215,3687,VISA,594.85,USD,Afriquia,fashion,online_payment,UK,Manchester,False,,21,1,2999,9
+TXN_3f1a2be1-3ff,2025-12-30T17:59:36.606109,USER_0447,3472,VISA,786.04,USD,Walmart,gas_station,transfer,France,Paris,False,,10,1,1116,9
+TXN_8b8f03ce-18e,2025-12-30T17:59:36.946753,USER_0160,2730,AMEX,660.31,USD,Google Play,online_shopping,online_payment,Morocco,Marrakech,False,,22,1,3016,17
+TXN_6dc57129-81d,2025-12-30T17:59:37.271190,USER_0445,2264,AMEX,68.76,USD,McDonalds,online_shopping,online_payment,Morocco,Agadir,False,,21,1,3001,28
+TXN_05bbd920-d60,2025-12-30T17:59:37.526199,USER_0023,7605,MASTERCARD,301.57,USD,Expedia,gas_station,purchase,Germany,Munich,False,,9,1,1474,50
+TXN_56ee5eda-732,2025-12-30T17:59:37.734671,USER_0082,9298,AMEX,865.6,USD,KFC,online_shopping,transfer,Spain,Valencia,False,,9,1,3490,7
+TXN_1e35c2f8-2ed,2025-12-30T17:59:37.939219,USER_0416,0069,DISCOVER,821.95,USD,Target,fashion,transfer,UAE,Sharjah,False,,19,1,3634,39
+TXN_778706d6-0d9,2025-12-30T17:59:38.146008,USER_0253,0272,AMEX,267.2,USD,Spotify,entertainment,withdrawal,Morocco,Rabat,False,,13,1,942,10
+TXN_c623b0ab-519,2025-12-30T17:59:38.353754,USER_0197,2938,MASTERCARD,723.74,USD,Airbnb,travel,transfer,Morocco,Marrakech,False,,18,1,3376,38
+TXN_b1b6d541-1f4,2025-12-30T17:59:38.559700,USER_0455,7324,DISCOVER,436.67,USD,KFC,entertainment,online_payment,Germany,Berlin,False,,20,1,2972,24
+TXN_0e6aa811-065,2025-12-30T17:59:38.767797,USER_0120,9258,VISA,443.94,USD,Expedia,fashion,purchase,USA,Los Angeles,False,,19,1,91,1
+TXN_855221ba-2a7,2025-12-30T17:59:38.998084,USER_0087,8322,MASTERCARD,543.65,USD,Spotify,travel,purchase,UK,Birmingham,False,,6,1,3078,14
+TXN_164c6a38-9dc,2025-12-30T17:59:39.228686,USER_0477,8698,DISCOVER,446.6,USD,Amazon,grocery,transfer,USA,Houston,False,,13,1,2282,17
+TXN_dfe73fa2-a3a,2025-12-30T17:59:39.457958,USER_0012,9107,AMEX,189.14,USD,Shell,travel,purchase,France,Lyon,False,,8,1,1504,20
+TXN_883a0bb5-40e,2025-12-30T17:59:39.722500,USER_0079,0096,AMEX,346.78,USD,Afriquia,electronics,online_payment,Spain,Seville,False,,20,1,2682,8
+TXN_6ccec06d-527,2025-12-30T17:59:39.981253,USER_0034,6745,VISA,578.91,USD,Total,entertainment,transfer,Spain,Valencia,False,,18,1,2868,12
+TXN_b5a2475e-6ad,2025-12-30T17:59:40.296889,USER_0309,0957,DISCOVER,34.7,USD,BP,fashion,transfer,USA,Miami,False,,11,1,746,33
+TXN_e8624ea0-cda,2025-12-30T17:59:40.500441,USER_0212,7987,DISCOVER,487.16,USD,KFC,fashion,withdrawal,UAE,Dubai,False,,13,1,3506,43
+TXN_f6cc58fe-dba,2025-12-30T17:59:40.712526,USER_0404,9994,AMEX,906.87,USD,Booking.com,online_shopping,purchase,UAE,Sharjah,False,,9,1,2440,25
+TXN_6f51814f-988,2025-12-30T17:59:40.951360,USER_0467,3259,AMEX,917.49,USD,Shell,fashion,withdrawal,USA,Houston,False,,23,1,119,19
+TXN_7fb1e867-fb0,2025-12-30T17:59:41.158586,USER_0386,3791,DISCOVER,319.9,USD,Google Play,restaurant,transfer,UAE,Sharjah,False,,11,1,1360,3
+TXN_0ed57555-486,2025-12-30T17:59:41.370167,USER_0069,1907,MASTERCARD,529.39,USD,Airbnb,gas_station,transfer,Germany,Hamburg,False,,9,1,794,49
+TXN_29821823-1cf,2025-12-30T17:59:41.579058,USER_0082,0442,MASTERCARD,686.69,USD,Total,gas_station,online_payment,UK,Manchester,False,,7,1,3452,16
+TXN_db2a18c8-f20,2025-12-30T17:59:41.782148,USER_0456,8665,AMEX,37.03,USD,Airbnb,travel,transfer,France,Toulouse,False,,23,1,148,36
+TXN_1fb6a61e-402,2025-12-30T17:59:41.988054,USER_0337,2677,VISA,543.52,USD,KFC,retail,transfer,UAE,Dubai,False,,8,1,3484,38
+TXN_2f41aca0-f96,2025-12-30T17:59:42.191466,USER_0349,7107,MASTERCARD,564.18,USD,McDonalds,fashion,withdrawal,Spain,Barcelona,False,,15,1,3641,49
+TXN_8e077f7c-62d,2025-12-30T17:59:42.394962,USER_0263,8172,DISCOVER,274.94,USD,Starbucks,fashion,transfer,Germany,Berlin,False,,17,1,2048,25
+TXN_c9785dad-ba3,2025-12-30T17:59:42.598287,USER_0059,9921,AMEX,646.4,USD,Walmart,restaurant,online_payment,Morocco,Fes,False,,17,1,3614,28
+TXN_c201f993-209,2025-12-30T17:59:42.818023,USER_0119,2700,DISCOVER,495.7,USD,Expedia,entertainment,online_payment,UK,Birmingham,False,,22,1,2915,16
+TXN_bc242757-865,2025-12-30T17:59:43.047078,USER_0445,4759,AMEX,46.8,USD,Afriquia,gas_station,purchase,Germany,Munich,False,,8,1,937,21
+TXN_6314cca9-d60,2025-12-30T17:59:43.268994,USER_0116,5093,AMEX,224.75,USD,McDonalds,travel,withdrawal,France,Nice,False,,15,1,2845,32
+TXN_e9fa86d6-f28,2025-12-30T17:59:43.485290,USER_0068,7595,VISA,877.93,USD,Spotify,grocery,online_payment,UAE,Dubai,False,,13,1,1128,42
+TXN_27e90c1e-390,2025-12-30T17:59:43.688776,USER_0337,3093,AMEX,394.98,USD,BP,entertainment,transfer,France,Nice,False,,17,1,3315,14
+TXN_63609f83-f27,2025-12-30T17:59:43.892839,USER_0430,5477,AMEX,689.72,USD,Total,retail,transfer,Morocco,Fes,False,,7,1,1646,28
+TXN_4b49dbee-748,2025-12-30T17:59:44.101858,USER_0272,7083,VISA,53.05,USD,Netflix,fashion,purchase,Morocco,Fes,False,,6,1,3359,13
+TXN_48e8c095-126,2025-12-30T17:59:44.305929,USER_0356,6487,DISCOVER,554.63,USD,McDonalds,entertainment,purchase,Morocco,Tangier,False,,12,1,3133,15
+TXN_5f773b94-4c5,2025-12-30T17:59:44.510593,USER_0112,8551,DISCOVER,827.94,USD,Apple Store,gas_station,transfer,Germany,Frankfurt,False,,18,1,276,29
+TXN_76417c7a-b7d,2025-12-30T17:59:44.722838,USER_0249,4110,VISA,89.43,USD,Apple Store,restaurant,online_payment,Spain,Valencia,False,,15,1,838,39
+TXN_cef51f8d-c47,2025-12-30T17:59:44.926911,USER_0396,8428,VISA,721.49,USD,Target,fashion,online_payment,France,Toulouse,False,,16,1,444,49
+TXN_b3417a3c-0c6,2025-12-30T17:59:45.142519,USER_0017,3605,AMEX,1742.48,USD,Target,fashion,transfer,China,Unknown,True,foreign_country,22,1,70,8164
+TXN_ea6bcf11-661,2025-12-30T17:59:45.356887,USER_0474,9646,MASTERCARD,570.8,USD,Spotify,fashion,purchase,Spain,Valencia,False,,8,1,309,32
+TXN_2c3ab21f-f8a,2025-12-30T17:59:45.562170,USER_0309,6134,DISCOVER,637.68,USD,BP,electronics,withdrawal,Morocco,Tangier,False,,20,1,2733,5
+TXN_9e223dca-5ab,2025-12-30T17:59:45.768825,USER_0131,3729,VISA,107.43,USD,Booking.com,travel,transfer,UK,Liverpool,False,,11,1,253,18
+TXN_92db5d41-c79,2025-12-30T17:59:45.984099,USER_0363,7789,DISCOVER,835.8,USD,McDonalds,travel,purchase,Morocco,Agadir,False,,13,1,2961,26
+TXN_16bc2cfd-1f6,2025-12-30T17:59:46.187348,USER_0219,8761,VISA,214.25,USD,Expedia,grocery,purchase,Spain,Valencia,False,,13,1,3464,36
+TXN_544e8632-4f7,2025-12-30T17:59:46.391882,USER_0103,3726,AMEX,723.44,USD,Netflix,retail,purchase,UAE,Abu Dhabi,False,,15,1,1699,48
+TXN_fb4b142c-4be,2025-12-30T17:59:46.615823,USER_0463,6482,DISCOVER,946.08,USD,Walmart,entertainment,purchase,France,Lyon,False,,14,1,245,31
+TXN_10f2c9ee-a84,2025-12-30T17:59:46.819771,USER_0270,9997,MASTERCARD,695.46,USD,Walmart,grocery,online_payment,Spain,Madrid,False,,8,1,2640,34
+TXN_c54bd0e7-4dd,2025-12-30T17:59:47.024233,USER_0420,6564,MASTERCARD,760.22,USD,BP,retail,withdrawal,UK,Liverpool,False,,12,1,3450,36
+TXN_4af4c15b-b20,2025-12-30T17:59:47.235548,USER_0289,2366,MASTERCARD,171.75,USD,Pizza Hut,retail,purchase,France,Marseille,False,,9,1,420,39
+TXN_49fb0af1-5d1,2025-12-30T17:59:47.439897,USER_0101,8043,VISA,160.84,USD,Marjane,online_shopping,transfer,USA,Miami,False,,6,1,944,12
+TXN_b3065146-246,2025-12-30T17:59:47.644401,USER_0037,5221,DISCOVER,282.02,USD,Walmart,fashion,transfer,Spain,Barcelona,False,,22,1,2812,13
+TXN_e7063b47-2ba,2025-12-30T17:59:47.853518,USER_0153,2255,MASTERCARD,604.41,USD,Expedia,restaurant,withdrawal,USA,Chicago,False,,18,1,127,48
+TXN_e2a501a4-b1a,2025-12-30T17:59:48.060696,USER_0393,6837,DISCOVER,121.04,USD,Marjane,electronics,transfer,France,Marseille,False,,20,1,1337,12
+TXN_42551076-7ce,2025-12-30T17:59:48.281075,USER_0163,8522,DISCOVER,885.06,USD,Google Play,online_shopping,withdrawal,UK,Birmingham,False,,10,1,1682,43
+TXN_d57aabd0-0e5,2025-12-30T17:59:48.510124,USER_0154,1573,DISCOVER,23130.44,USD,Spotify,travel,purchase,UAE,Dubai,True,high_amount,22,1,361,1132
+TXN_f9c16a8b-b51,2025-12-30T17:59:48.716379,USER_0298,4575,MASTERCARD,900.1,USD,Netflix,entertainment,transfer,France,Paris,False,,23,1,3185,4
+TXN_2b159658-2c1,2025-12-30T17:59:48.919295,USER_0471,2583,AMEX,651.58,USD,KFC,fashion,withdrawal,Spain,Seville,False,,15,1,1415,8
+TXN_ef8967d0-5cf,2025-12-30T17:59:49.124930,USER_0421,9863,VISA,252.14,USD,Expedia,travel,transfer,Morocco,Casablanca,False,,21,1,3427,2
+TXN_c073719f-9cb,2025-12-30T17:59:49.332089,USER_0479,2237,AMEX,568.41,USD,Booking.com,grocery,transfer,UK,Manchester,False,,15,1,1883,36
+TXN_8079a023-664,2025-12-30T17:59:49.534883,USER_0351,9410,VISA,95.76,USD,Netflix,travel,purchase,France,Paris,False,,17,1,2132,26
+TXN_378cbe42-1d7,2025-12-30T17:59:49.746218,USER_0239,8768,VISA,118.3,USD,Spotify,travel,withdrawal,UAE,Dubai,False,,8,1,3104,22
+TXN_f6cbab97-7e0,2025-12-30T17:59:49.953561,USER_0133,3527,DISCOVER,235.55,USD,Apple Store,grocery,online_payment,Germany,Munich,False,,6,1,440,4
+TXN_14dbb72c-48b,2025-12-30T17:59:50.157402,USER_0124,4732,MASTERCARD,597.76,USD,Apple Store,grocery,withdrawal,UK,Birmingham,False,,16,1,2869,8
+TXN_ad5855e3-4af,2025-12-30T17:59:50.361829,USER_0083,7153,MASTERCARD,329.27,USD,Airbnb,restaurant,purchase,Morocco,Rabat,False,,20,1,1505,0
+TXN_1142996f-591,2025-12-30T17:59:50.566131,USER_0253,8427,VISA,301.5,USD,McDonalds,fashion,online_payment,Spain,Madrid,False,,19,1,138,3
+TXN_2f17a363-9fe,2025-12-30T17:59:50.769278,USER_0435,7134,MASTERCARD,681.27,USD,KFC,restaurant,transfer,USA,Chicago,False,,9,1,2511,47
+TXN_6d2a2086-cd9,2025-12-30T17:59:50.972763,USER_0154,5833,AMEX,237.48,USD,Expedia,grocery,online_payment,USA,New York,False,,11,1,693,40
+TXN_8e08146f-528,2025-12-30T17:59:51.180261,USER_0036,1008,DISCOVER,74.23,USD,Spotify,fashion,purchase,France,Paris,False,,11,1,1935,40
+TXN_806f8b24-b67,2025-12-30T17:59:51.384201,USER_0447,4222,DISCOVER,399.23,USD,Booking.com,entertainment,online_payment,USA,Chicago,False,,11,1,342,17
+TXN_1d2099c0-45b,2025-12-30T17:59:51.587969,USER_0381,8126,DISCOVER,843.36,USD,Target,retail,transfer,UK,London,False,,17,1,682,0
+TXN_27fa31f8-395,2025-12-30T17:59:51.796478,USER_0015,3999,VISA,356.56,USD,Apple Store,entertainment,online_payment,France,Paris,False,,18,1,2194,14
+TXN_4bd6ebbe-89e,2025-12-30T17:59:52.001123,USER_0200,9213,MASTERCARD,318.9,USD,KFC,entertainment,purchase,UAE,Dubai,False,,9,1,1852,48
+TXN_a3d589db-10d,2025-12-30T17:59:52.204733,USER_0022,5493,DISCOVER,630.8,USD,Carrefour,electronics,withdrawal,USA,Miami,False,,22,1,340,1
+TXN_ebc5a96a-c60,2025-12-30T17:59:52.408915,USER_0311,5123,AMEX,670.22,USD,Booking.com,travel,purchase,Spain,Valencia,False,,19,1,2793,2
+TXN_f8db50c3-134,2025-12-30T17:59:52.614693,USER_0125,8690,MASTERCARD,695.34,USD,Target,entertainment,purchase,Germany,Frankfurt,False,,8,1,2064,45
+TXN_e5c2a87d-9bb,2025-12-30T17:59:52.836514,USER_0117,4075,DISCOVER,57.47,USD,Netflix,restaurant,transfer,Spain,Seville,False,,13,1,3201,36
+TXN_2e58070a-701,2025-12-30T17:59:53.041863,USER_0205,6660,MASTERCARD,451.47,USD,Apple Store,restaurant,purchase,Spain,Madrid,False,,23,1,1856,8
+TXN_3d176d30-057,2025-12-30T17:59:53.246437,USER_0349,7729,AMEX,684.89,USD,Carrefour,electronics,withdrawal,UAE,Dubai,False,,15,1,1924,11
+TXN_30526d6b-d2e,2025-12-30T17:59:53.461481,USER_0280,1132,AMEX,175.03,USD,Total,grocery,transfer,Spain,Seville,False,,8,1,2394,10
+TXN_45e92793-a91,2025-12-30T17:59:53.675943,USER_0195,4170,MASTERCARD,2318.07,USD,Amazon,online_shopping,transfer,Nigeria,Unknown,True,foreign_country,18,1,31,3694
+TXN_560ede8c-602,2025-12-30T17:59:53.881234,USER_0125,7603,AMEX,512.2,USD,Spotify,fashion,online_payment,France,Marseille,False,,7,1,3181,15
+TXN_cf293b7b-05a,2025-12-30T17:59:54.231580,USER_0454,4778,VISA,149.45,USD,Starbucks,entertainment,transfer,France,Marseille,False,,8,1,1855,6
+TXN_112ca153-878,2025-12-30T17:59:54.466316,USER_0303,4400,VISA,229.68,USD,Starbucks,electronics,online_payment,France,Nice,False,,21,1,353,19
+TXN_c6fa8c26-b1b,2025-12-30T17:59:54.708827,USER_0120,0872,MASTERCARD,749.9,USD,Shell,travel,online_payment,UK,Manchester,False,,19,1,141,48
+TXN_3265fab8-50d,2025-12-30T17:59:54.949970,USER_0415,1678,AMEX,964.43,USD,Spotify,fashion,transfer,Germany,Frankfurt,False,,6,1,1076,18
+TXN_629b5f8a-826,2025-12-30T17:59:55.171619,USER_0325,7673,AMEX,961.46,USD,Walmart,entertainment,transfer,UAE,Abu Dhabi,False,,15,1,1503,23
+TXN_b00adb3b-b8a,2025-12-30T17:59:56.144058,USER_0234,5447,VISA,25.03,USD,Google Play,online_shopping,online_payment,UK,Birmingham,False,,16,1,1840,1
+TXN_59d97b83-1ed,2025-12-30T17:59:56.598667,USER_0157,9486,VISA,74.81,USD,Apple Store,travel,online_payment,UAE,Sharjah,False,,12,1,2077,40
+TXN_29448bdd-23c,2025-12-30T17:59:57.004572,USER_0477,2649,MASTERCARD,234.68,USD,Pizza Hut,restaurant,online_payment,Morocco,Rabat,False,,15,1,163,22
+TXN_ceb4b073-717,2025-12-30T17:59:57.366574,USER_0205,9248,DISCOVER,791.44,USD,Starbucks,gas_station,withdrawal,Morocco,Rabat,False,,23,1,2923,21
+TXN_01554b27-7ce,2025-12-30T17:59:57.866483,USER_0325,7524,DISCOVER,49.51,USD,Pizza Hut,grocery,withdrawal,France,Lyon,False,,15,1,1771,38
+TXN_a272b06d-7d1,2025-12-30T17:59:58.389557,USER_0443,5923,DISCOVER,454.69,USD,Booking.com,gas_station,online_payment,Spain,Barcelona,False,,14,1,359,11
+TXN_ced7c923-548,2025-12-30T17:59:58.606258,USER_0072,4649,AMEX,989.08,USD,McDonalds,entertainment,purchase,UK,Liverpool,False,,15,1,2794,46
+TXN_33edeba4-984,2025-12-30T17:59:58.823538,USER_0066,3179,DISCOVER,310.17,USD,Google Play,entertainment,purchase,France,Nice,False,,15,1,1836,31
+TXN_8ac368da-1fd,2025-12-30T17:59:59.034614,USER_0359,9485,VISA,206.58,USD,Target,retail,online_payment,Germany,Hamburg,False,,9,1,1229,28
+TXN_035a61fd-444,2025-12-30T17:59:59.244417,USER_0278,1785,DISCOVER,707.77,USD,Marjane,restaurant,purchase,France,Nice,False,,15,1,1411,11
+TXN_a0cef3ac-301,2025-12-30T17:59:59.457890,USER_0045,3123,MASTERCARD,973.92,USD,Amazon,gas_station,transfer,Morocco,Rabat,False,,18,1,2546,7
+TXN_22baa4e9-04e,2025-12-30T17:59:59.676353,USER_0291,1036,DISCOVER,164.66,USD,Afriquia,gas_station,online_payment,UK,Manchester,False,,14,1,2494,16
+TXN_d66a14c5-6fc,2025-12-30T17:59:59.888208,USER_0165,5570,MASTERCARD,460.24,USD,Target,online_shopping,withdrawal,Morocco,Rabat,False,,18,1,2930,43
+TXN_865ab37d-dfb,2025-12-30T18:00:00.106597,USER_0171,6871,DISCOVER,973.89,USD,McDonalds,grocery,online_payment,UK,Birmingham,False,,8,1,1242,46
+TXN_22975a81-2b4,2025-12-30T18:00:00.329090,USER_0410,7927,AMEX,91.04,USD,Google Play,travel,online_payment,USA,Chicago,False,,13,1,80,36
+TXN_0db004d1-6c5,2025-12-30T18:00:00.595023,USER_0391,4126,DISCOVER,845.83,USD,Afriquia,electronics,transfer,USA,Houston,False,,12,1,2135,23
+TXN_564382bc-f56,2025-12-30T18:00:01.172811,USER_0349,2041,VISA,38.69,USD,Total,gas_station,purchase,USA,Los Angeles,False,,14,1,313,2
+TXN_d25a0962-a69,2025-12-30T18:00:01.782890,USER_0328,6925,DISCOVER,62.52,USD,Amazon,fashion,transfer,France,Nice,False,,19,1,2140,44
+TXN_d733685a-0d2,2025-12-30T18:00:02.486035,USER_0341,1062,AMEX,305.83,USD,Netflix,entertainment,online_payment,Spain,Madrid,False,,21,1,2696,43
+TXN_414202e0-872,2025-12-30T18:00:02.907244,USER_0469,0278,AMEX,75.56,USD,Google Play,travel,online_payment,UK,Manchester,False,,7,1,1830,8
+TXN_bd304c13-e74,2025-12-30T18:00:03.289222,USER_0418,7910,DISCOVER,845.93,USD,Walmart,electronics,purchase,USA,Miami,False,,7,1,1346,18
+TXN_7d07c74d-3b8,2025-12-30T18:00:03.504279,USER_0304,4581,VISA,547.42,USD,Pizza Hut,electronics,withdrawal,Germany,Munich,False,,13,1,1096,10
+TXN_8e153d09-816,2025-12-30T18:00:03.986679,USER_0134,0476,MASTERCARD,153.98,USD,McDonalds,travel,online_payment,UK,Birmingham,False,,19,1,2441,3
+TXN_07af3273-cdc,2025-12-30T18:00:04.508105,USER_0300,8249,MASTERCARD,344.27,USD,Amazon,online_shopping,withdrawal,France,Toulouse,False,,23,1,2015,40
+TXN_3c71f607-bb5,2025-12-30T18:00:05.471503,USER_0433,7130,DISCOVER,566.17,USD,Airbnb,online_shopping,online_payment,Germany,Munich,False,,21,1,950,1
+TXN_f2c05eef-596,2025-12-30T18:00:06.028649,USER_0394,9129,VISA,97.84,USD,Total,restaurant,transfer,UK,Manchester,False,,20,1,2566,35
+TXN_4269759f-c9b,2025-12-30T18:00:06.284940,USER_0436,8239,VISA,55.26,USD,Afriquia,retail,online_payment,Germany,Berlin,False,,15,1,433,20
+TXN_9e068796-6bf,2025-12-30T18:00:06.640318,USER_0247,4621,DISCOVER,800.54,USD,BP,online_shopping,withdrawal,UK,Manchester,False,,10,1,2031,34
+TXN_679d48ff-7b0,2025-12-30T18:00:06.847812,USER_0150,2435,MASTERCARD,239.75,USD,Total,grocery,purchase,France,Lyon,False,,13,1,1123,38
+TXN_4810d261-b5c,2025-12-30T18:00:07.164479,USER_0284,6510,DISCOVER,585.49,USD,Expedia,retail,purchase,UAE,Sharjah,False,,19,1,565,19
+TXN_c2972aa1-928,2025-12-30T18:00:07.482272,USER_0452,8965,DISCOVER,283.62,USD,BP,travel,withdrawal,Germany,Hamburg,False,,18,1,2980,10
+TXN_0439db0d-31e,2025-12-30T18:00:07.703556,USER_0134,6133,DISCOVER,970.98,USD,Airbnb,travel,transfer,Morocco,Agadir,False,,9,1,1661,42
+TXN_476e2adf-525,2025-12-30T18:00:08.473534,USER_0189,4138,AMEX,667.18,USD,Afriquia,online_shopping,transfer,UAE,Dubai,False,,7,1,1895,34
+TXN_6035ffaf-985,2025-12-30T18:00:08.684015,USER_0166,7085,DISCOVER,996.04,USD,Total,electronics,transfer,Morocco,Rabat,False,,23,1,3297,16
+TXN_2017495d-962,2025-12-30T18:00:08.918289,USER_0447,7257,AMEX,187.38,USD,Spotify,travel,withdrawal,Germany,Frankfurt,False,,16,1,970,6
+TXN_af765319-6a8,2025-12-30T18:00:09.158103,USER_0318,4048,MASTERCARD,810.92,USD,McDonalds,gas_station,online_payment,Germany,Berlin,False,,19,1,1179,15
+TXN_fa8defe5-f16,2025-12-30T18:00:09.372500,USER_0146,1720,VISA,521.31,USD,Expedia,online_shopping,purchase,Germany,Munich,False,,7,1,455,3
+TXN_41397427-efe,2025-12-30T18:00:09.597180,USER_0374,7193,AMEX,306.73,USD,Netflix,restaurant,online_payment,France,Nice,False,,7,1,2299,7
+TXN_9ec22b33-22a,2025-12-30T18:00:09.808760,USER_0190,0854,MASTERCARD,487.89,USD,Starbucks,grocery,transfer,UAE,Dubai,False,,23,1,3626,21
+TXN_853414fa-a97,2025-12-30T18:00:10.054220,USER_0281,7433,VISA,410.99,USD,Netflix,entertainment,purchase,Spain,Valencia,False,,17,1,3289,25
+TXN_58e5756e-8d7,2025-12-30T18:00:10.322042,USER_0154,1982,VISA,783.83,USD,Pizza Hut,fashion,online_payment,Morocco,Tangier,False,,22,1,411,0
+TXN_850f71bd-a76,2025-12-30T18:00:10.871573,USER_0372,8910,AMEX,285.2,USD,Spotify,grocery,purchase,UAE,Dubai,False,,21,1,2958,2
+TXN_5f4cc321-bbc,2025-12-30T18:00:11.302873,USER_0412,3877,VISA,114.67,USD,Pizza Hut,fashion,purchase,USA,Houston,False,,22,1,2528,11
+TXN_0f7f04ce-bba,2025-12-30T18:00:11.512575,USER_0366,3139,MASTERCARD,436.07,USD,Carrefour,travel,purchase,Germany,Munich,False,,11,1,3576,42
+TXN_e19767e7-ffd,2025-12-30T18:00:11.725875,USER_0490,0516,AMEX,280.47,USD,Apple Store,travel,online_payment,Germany,Berlin,False,,20,1,1545,33
+TXN_b8c0ec98-80c,2025-12-30T18:00:11.988122,USER_0383,9144,DISCOVER,713.52,USD,Target,entertainment,online_payment,Germany,Frankfurt,False,,13,1,3076,9
+TXN_513587af-9f7,2025-12-30T18:00:12.209540,USER_0499,5504,DISCOVER,40.97,USD,Spotify,electronics,transfer,Morocco,Tangier,False,,20,1,1703,31
+TXN_15a33825-963,2025-12-30T18:00:13.181602,USER_0490,8922,DISCOVER,532.6,USD,Carrefour,online_shopping,online_payment,UAE,Sharjah,False,,19,1,195,6
+TXN_c8643044-3bf,2025-12-30T18:00:13.665906,USER_0238,2244,AMEX,107.47,USD,Amazon,grocery,purchase,France,Paris,False,,6,1,3410,32
+TXN_f6c69f90-0bd,2025-12-30T18:00:13.941144,USER_0357,9564,DISCOVER,526.38,USD,Spotify,restaurant,online_payment,France,Toulouse,False,,22,1,1471,9
+TXN_155ece90-3ea,2025-12-30T18:00:14.598233,USER_0107,0563,VISA,740.88,USD,Target,grocery,withdrawal,France,Toulouse,False,,19,1,1290,24
+TXN_bbdb0db4-c68,2025-12-30T18:00:14.813209,USER_0156,3817,MASTERCARD,792.98,USD,BP,electronics,withdrawal,Germany,Hamburg,False,,16,1,765,27
+TXN_bdf7f64f-eeb,2025-12-30T18:00:15.068788,USER_0195,5119,AMEX,5974.65,USD,Amazon,travel,purchase,France,Marseille,True,high_amount,10,1,71,3599
+TXN_c56f6715-8bd,2025-12-30T18:00:15.278251,USER_0196,0666,VISA,1463.18,USD,KFC,fashion,transfer,France,Lyon,True,rapid_succession,13,1,106,5528
+TXN_7c17a64f-eab,2025-12-30T18:00:15.620838,USER_0461,5264,VISA,213.67,USD,Starbucks,fashion,transfer,UAE,Abu Dhabi,False,,16,1,1821,22
+TXN_f8324569-c0f,2025-12-30T18:00:15.902421,USER_0311,8687,AMEX,2065.14,USD,Amazon,fashion,purchase,China,Unknown,True,foreign_country,23,1,325,1147
+TXN_a80683cc-5a1,2025-12-30T18:00:16.228408,USER_0037,0763,VISA,2798.07,USD,Apple Store,electronics,withdrawal,China,Unknown,True,foreign_country,21,1,280,8040
+TXN_4c7a33de-961,2025-12-30T18:00:16.605736,USER_0094,2419,DISCOVER,924.13,USD,Pizza Hut,electronics,transfer,Spain,Valencia,False,,17,1,3489,19
+TXN_e42f4a2e-96b,2025-12-30T18:00:16.830366,USER_0191,3719,DISCOVER,496.6,USD,Target,grocery,transfer,UAE,Abu Dhabi,False,,22,1,3273,24
+TXN_19ca7f3b-327,2025-12-30T18:00:17.191363,USER_0400,2139,VISA,988.43,USD,Shell,online_shopping,withdrawal,UK,Manchester,False,,15,1,2045,39
+TXN_887e5aa9-1d9,2025-12-30T18:00:17.397133,USER_0174,3250,VISA,459.96,USD,Pizza Hut,grocery,transfer,Morocco,Agadir,False,,20,1,1187,5
+TXN_d97f257a-476,2025-12-30T18:00:17.770836,USER_0126,7759,DISCOVER,707.58,USD,Google Play,fashion,withdrawal,Germany,Berlin,False,,10,1,2155,7
+TXN_baa291ab-bde,2025-12-30T18:00:18.153919,USER_0176,1224,MASTERCARD,203.22,USD,Walmart,entertainment,transfer,USA,Miami,False,,14,1,2820,43
+TXN_9dc60327-568,2025-12-30T18:00:19.131569,USER_0436,2177,VISA,503.22,USD,Apple Store,grocery,online_payment,Spain,Madrid,False,,14,1,1902,15
+TXN_3e699685-751,2025-12-30T18:00:19.357071,USER_0129,4606,DISCOVER,229.93,USD,BP,gas_station,transfer,Spain,Seville,False,,22,1,819,23
+TXN_d8f87e60-2e6,2025-12-30T18:00:19.738087,USER_0037,4788,AMEX,344.55,USD,KFC,online_shopping,online_payment,Germany,Munich,False,,16,1,802,18
+TXN_7a6a4b12-87e,2025-12-30T18:00:19.984290,USER_0243,4159,MASTERCARD,208.64,USD,Carrefour,entertainment,withdrawal,Morocco,Casablanca,False,,15,1,2084,12
+TXN_a53d5a67-f8c,2025-12-30T18:00:20.257971,USER_0017,2775,AMEX,89.91,USD,KFC,electronics,withdrawal,Morocco,Rabat,False,,22,1,2277,23
+TXN_06cc7fb5-89d,2025-12-30T18:00:20.562437,USER_0168,6482,AMEX,149.2,USD,Shell,travel,purchase,USA,New York,False,,22,1,2832,41
+TXN_32088731-e35,2025-12-30T18:00:20.918837,USER_0346,3756,DISCOVER,972.97,USD,Amazon,gas_station,transfer,Morocco,Agadir,False,,15,1,1364,3
+TXN_56217ec6-c1d,2025-12-30T18:00:21.225583,USER_0377,9612,MASTERCARD,466.93,USD,Spotify,electronics,online_payment,France,Paris,False,,14,1,518,13
+TXN_4c3375cb-844,2025-12-30T18:00:22.140876,USER_0232,2527,MASTERCARD,837.94,USD,Airbnb,grocery,purchase,USA,New York,False,,6,1,2295,27
+TXN_aa5b1ebc-f9a,2025-12-30T18:00:22.504912,USER_0106,1327,DISCOVER,875.25,USD,Spotify,restaurant,withdrawal,Germany,Hamburg,False,,9,1,536,21
+TXN_b4ae1016-489,2025-12-30T18:00:22.712436,USER_0159,8139,MASTERCARD,475.42,USD,Spotify,electronics,transfer,UK,Manchester,False,,15,1,1759,47
+TXN_9252aa94-c8a,2025-12-30T18:00:22.920501,USER_0271,6675,MASTERCARD,165.37,USD,Amazon,grocery,withdrawal,Germany,Berlin,False,,9,1,2654,0
+TXN_d232fa68-120,2025-12-30T18:00:23.149327,USER_0493,3354,MASTERCARD,752.76,USD,Afriquia,gas_station,transfer,UAE,Sharjah,False,,16,1,1571,44
+TXN_72b61bcf-3f8,2025-12-30T18:00:23.358373,USER_0292,8336,VISA,451.89,USD,Afriquia,grocery,purchase,Spain,Madrid,False,,17,1,94,25
+TXN_aa62688a-91f,2025-12-30T18:00:23.576252,USER_0015,9790,AMEX,298.79,USD,Afriquia,fashion,online_payment,UK,Manchester,False,,22,1,769,5
+TXN_c46cdca1-683,2025-12-30T18:00:23.850102,USER_0411,6797,AMEX,883.58,USD,Total,fashion,purchase,UAE,Sharjah,False,,10,1,473,48
+TXN_daf3f976-677,2025-12-30T18:00:24.216257,USER_0216,7942,MASTERCARD,917.02,USD,Google Play,retail,online_payment,UAE,Abu Dhabi,False,,9,1,1405,23
+TXN_03388e24-9f7,2025-12-30T18:00:24.547715,USER_0022,4004,MASTERCARD,246.61,USD,Total,travel,withdrawal,Germany,Hamburg,False,,10,1,1581,3
+TXN_18462284-0ba,2025-12-30T18:00:24.813389,USER_0473,1684,AMEX,118.68,USD,Target,entertainment,online_payment,Spain,Madrid,False,,9,1,1897,27
+TXN_e8de5e52-80a,2025-12-30T18:00:25.128572,USER_0066,3881,MASTERCARD,906.48,USD,Amazon,retail,online_payment,UK,London,False,,19,1,2355,48
+TXN_526cbbe5-372,2025-12-30T18:00:25.337452,USER_0231,9581,VISA,359.22,USD,Total,online_shopping,online_payment,USA,Miami,False,,22,1,3009,8
+TXN_e368d8e2-59c,2025-12-30T18:00:25.571203,USER_0328,5222,DISCOVER,560.48,USD,Marjane,gas_station,withdrawal,Spain,Madrid,False,,13,1,1208,26
+TXN_9c2f53cb-31f,2025-12-30T18:00:25.781880,USER_0456,3057,VISA,887.76,USD,Marjane,electronics,online_payment,UAE,Dubai,False,,14,1,407,20
+TXN_c430ebd7-b1f,2025-12-30T18:00:25.989174,USER_0400,2798,AMEX,647.77,USD,Google Play,grocery,transfer,Germany,Munich,False,,10,1,269,13
+TXN_e7adadda-186,2025-12-30T18:00:26.194204,USER_0067,0713,DISCOVER,453.55,USD,Amazon,gas_station,transfer,Spain,Valencia,False,,21,1,493,18
+TXN_79749044-13f,2025-12-30T18:00:26.401043,USER_0282,6951,AMEX,302.64,USD,Expedia,restaurant,online_payment,Spain,Valencia,False,,23,1,1021,18
+TXN_d7849b84-bb8,2025-12-30T18:00:26.632712,USER_0256,6955,AMEX,662.05,USD,Shell,online_shopping,withdrawal,USA,Chicago,False,,22,1,233,14
+TXN_a170e422-93d,2025-12-30T18:00:26.962520,USER_0258,1409,VISA,984.71,USD,Shell,retail,purchase,UK,Liverpool,False,,19,1,1138,43
+TXN_8885c2a6-cf2,2025-12-30T18:00:27.687518,USER_0187,3511,MASTERCARD,90.81,USD,KFC,online_shopping,online_payment,UK,Liverpool,False,,23,1,3642,21
+TXN_a25a6ce3-9ff,2025-12-30T18:00:28.191769,USER_0290,5353,AMEX,616.74,USD,Starbucks,grocery,transfer,Germany,Hamburg,False,,21,1,1577,1
+TXN_68ad06b5-4cf,2025-12-30T18:00:28.457623,USER_0163,8282,VISA,491.89,USD,Expedia,online_shopping,withdrawal,France,Toulouse,False,,19,1,1147,7
+TXN_92c394ef-f32,2025-12-30T18:00:30.074179,USER_0295,5543,MASTERCARD,149.46,USD,Marjane,restaurant,online_payment,UK,Liverpool,False,,15,1,1879,14
+TXN_5fb5e9c0-669,2025-12-30T18:00:31.118292,USER_0371,3664,AMEX,741.99,USD,Airbnb,electronics,transfer,UAE,Abu Dhabi,False,,12,1,1259,21
+TXN_061c7704-4a0,2025-12-30T18:00:32.186516,USER_0121,8265,VISA,935.24,USD,Amazon,retail,online_payment,UAE,Dubai,False,,20,1,1442,34
+TXN_79fa53aa-535,2025-12-30T18:00:32.632377,USER_0072,4185,AMEX,2649.99,USD,Expedia,grocery,transfer,Unknown,Unknown,True,foreign_country,20,1,35,2270
+TXN_14b51bc9-af9,2025-12-30T18:00:33.011150,USER_0422,0592,DISCOVER,521.85,USD,Afriquia,restaurant,transfer,UAE,Dubai,False,,18,1,544,36
+TXN_ce6db236-fa3,2025-12-30T18:00:33.425576,USER_0130,9818,AMEX,589.74,USD,Netflix,fashion,purchase,Spain,Seville,False,,7,1,2696,19
+TXN_a47a9485-835,2025-12-30T18:00:34.937629,USER_0156,8142,MASTERCARD,369.5,USD,Walmart,travel,withdrawal,USA,New York,False,,18,1,410,2
+TXN_603fca16-1ab,2025-12-30T18:00:35.616017,USER_0348,7126,VISA,352.28,USD,Starbucks,gas_station,online_payment,Morocco,Fes,False,,6,1,3498,13
+TXN_8798c304-5a4,2025-12-30T18:00:35.924380,USER_0357,4618,VISA,826.17,USD,Airbnb,online_shopping,withdrawal,USA,Miami,False,,18,1,2882,27
+TXN_e87193ed-7e6,2025-12-30T18:00:36.198769,USER_0089,3650,MASTERCARD,72.76,USD,Shell,fashion,online_payment,Morocco,Marrakech,False,,20,1,1912,34
+TXN_ab7bd7ca-f88,2025-12-30T18:00:36.462721,USER_0246,5399,VISA,555.62,USD,Shell,fashion,online_payment,UK,Birmingham,False,,17,1,3397,23
+TXN_5631ad58-0cb,2025-12-30T18:00:36.764836,USER_0017,0764,VISA,801.69,USD,BP,gas_station,online_payment,USA,Houston,False,,20,1,1837,48
+TXN_1d96a3ea-ba8,2025-12-30T18:00:36.992360,USER_0280,3985,DISCOVER,665.73,USD,Netflix,grocery,purchase,USA,Houston,False,,14,1,2676,22
+TXN_9ac0ca1d-a22,2025-12-30T18:00:37.266548,USER_0160,7258,DISCOVER,434.28,USD,Airbnb,gas_station,transfer,USA,Houston,False,,11,1,1564,37
+TXN_2bb7f6c8-c38,2025-12-30T18:00:37.560250,USER_0251,9042,MASTERCARD,297.46,USD,Target,online_shopping,online_payment,UK,Manchester,False,,18,1,2215,34
+TXN_e4815537-59b,2025-12-30T18:00:37.904958,USER_0328,3038,AMEX,920.56,USD,Carrefour,entertainment,withdrawal,UAE,Abu Dhabi,False,,23,1,3586,40
+TXN_ee3f640e-9c7,2025-12-30T18:00:38.328827,USER_0477,7285,MASTERCARD,501.15,USD,Pizza Hut,grocery,withdrawal,Germany,Munich,False,,18,1,363,4
+TXN_bd064017-6bb,2025-12-30T18:00:38.548138,USER_0258,2252,AMEX,210.67,USD,BP,entertainment,withdrawal,Morocco,Marrakech,False,,6,1,2021,25
+TXN_726e99f3-a77,2025-12-30T18:00:38.797074,USER_0012,3952,MASTERCARD,628.35,USD,Carrefour,entertainment,purchase,Germany,Hamburg,False,,8,1,1970,2
+TXN_63bb4319-fa8,2025-12-30T18:00:39.014727,USER_0258,0311,AMEX,860.79,USD,BP,entertainment,transfer,Spain,Valencia,False,,20,1,2635,44
+TXN_d05a2594-2a2,2025-12-30T18:00:39.249701,USER_0303,8621,AMEX,437.9,USD,Pizza Hut,entertainment,transfer,USA,Miami,False,,21,1,1053,1
+TXN_126e4b72-65e,2025-12-30T18:00:39.491656,USER_0105,4198,AMEX,452.11,USD,KFC,online_shopping,transfer,UAE,Abu Dhabi,False,,12,1,2066,50
+TXN_b53d8c98-c7d,2025-12-30T18:00:39.834591,USER_0007,1148,DISCOVER,970.62,USD,Airbnb,restaurant,withdrawal,Spain,Valencia,False,,7,1,2378,10
+TXN_fc066e17-30b,2025-12-30T18:00:40.148139,USER_0422,1976,AMEX,966.76,USD,Starbucks,retail,transfer,Spain,Seville,False,,18,1,839,7
+TXN_bf74778c-914,2025-12-30T18:00:40.368113,USER_0488,8990,MASTERCARD,980.21,USD,BP,fashion,transfer,Germany,Frankfurt,False,,15,1,124,18
+TXN_d195c226-31a,2025-12-30T18:00:40.622142,USER_0140,0856,DISCOVER,182.34,USD,Expedia,gas_station,online_payment,Morocco,Fes,False,,13,1,576,50
+TXN_cb7e1329-141,2025-12-30T18:00:41.189912,USER_0080,4799,AMEX,583.2,USD,Afriquia,entertainment,purchase,France,Paris,False,,22,1,3175,15
+TXN_b46229e6-8b3,2025-12-30T18:00:41.418889,USER_0126,4373,MASTERCARD,805.96,USD,Amazon,online_shopping,transfer,France,Marseille,False,,20,1,2821,9
+TXN_95c10231-a49,2025-12-30T18:00:41.750396,USER_0020,5757,AMEX,395.51,USD,Amazon,gas_station,withdrawal,USA,Houston,False,,23,1,645,15
+TXN_34f6890c-984,2025-12-30T18:00:42.055740,USER_0316,5168,DISCOVER,840.11,USD,BP,entertainment,purchase,Germany,Berlin,False,,20,1,1089,16
+TXN_c22f3567-f4c,2025-12-30T18:00:42.518834,USER_0349,0168,AMEX,315.26,USD,Marjane,electronics,purchase,UAE,Dubai,False,,22,1,2172,30
+TXN_20f3ab97-be9,2025-12-30T18:00:43.074105,USER_0426,4843,MASTERCARD,967.39,USD,Apple Store,online_shopping,purchase,UK,Birmingham,True,rapid_succession,8,1,150,9602
+TXN_2c90f488-3bd,2025-12-30T18:00:43.290525,USER_0406,0716,MASTERCARD,678.8,USD,BP,fashion,online_payment,USA,Houston,False,,11,1,1033,41
+TXN_489f1d1a-3bb,2025-12-30T18:00:43.510346,USER_0076,5875,DISCOVER,625.91,USD,Target,grocery,online_payment,USA,Houston,False,,18,1,1973,23
+TXN_1d7c752e-f5c,2025-12-30T18:00:43.808894,USER_0024,2438,MASTERCARD,910.77,USD,Airbnb,travel,transfer,USA,Chicago,False,,20,1,1754,31
+TXN_6311632c-6a1,2025-12-30T18:00:44.198431,USER_0402,3290,MASTERCARD,621.32,USD,Total,grocery,transfer,France,Paris,False,,23,1,2220,16
+TXN_fe8ffd08-f5f,2025-12-30T18:00:44.429240,USER_0437,2097,AMEX,199.1,USD,Target,travel,transfer,UAE,Sharjah,False,,23,1,2163,33
+TXN_b4c2fcec-d2b,2025-12-30T18:00:44.712736,USER_0280,2222,VISA,663.29,USD,Afriquia,restaurant,purchase,France,Toulouse,False,,23,1,2798,39
+TXN_55f5e503-869,2025-12-30T18:00:44.937572,USER_0284,4770,MASTERCARD,501.61,USD,Expedia,fashion,withdrawal,France,Nice,False,,10,1,1569,12
+TXN_0251d577-23c,2025-12-30T18:00:45.154213,USER_0146,1136,DISCOVER,879.82,USD,Amazon,restaurant,online_payment,France,Nice,False,,20,1,739,38
+TXN_95467e6a-f8b,2025-12-30T18:00:45.424028,USER_0191,3486,VISA,829.16,USD,Shell,electronics,purchase,UK,Manchester,False,,19,1,1815,19
+TXN_4c1d34c4-575,2025-12-30T18:00:45.771626,USER_0010,8821,VISA,169.6,USD,Afriquia,entertainment,withdrawal,Morocco,Tangier,False,,12,1,2000,33
+TXN_3d4d6dca-70c,2025-12-30T18:00:45.976323,USER_0303,4727,MASTERCARD,146.58,USD,Pizza Hut,travel,withdrawal,UAE,Abu Dhabi,False,,7,1,3468,19
+TXN_c02a3637-cf2,2025-12-30T18:00:46.184955,USER_0224,3933,MASTERCARD,735.01,USD,Carrefour,online_shopping,withdrawal,UAE,Dubai,False,,16,1,1498,2
+TXN_6f7ecd92-409,2025-12-30T18:00:46.394847,USER_0462,4548,DISCOVER,259.03,USD,Spotify,electronics,transfer,Morocco,Marrakech,False,,18,1,3297,49
+TXN_e6017f1d-c76,2025-12-30T18:00:46.609407,USER_0218,0797,AMEX,524.27,USD,Walmart,restaurant,purchase,Spain,Madrid,False,,6,1,1017,18
+TXN_f814c5e4-b14,2025-12-30T18:00:46.886244,USER_0057,7862,MASTERCARD,796.91,USD,Expedia,online_shopping,withdrawal,USA,New York,False,,18,1,2833,37
+TXN_b6d9c118-2e1,2025-12-30T18:00:47.172076,USER_0296,4732,DISCOVER,513.44,USD,Amazon,restaurant,withdrawal,France,Paris,False,,8,1,2312,39
+TXN_b1a3e54f-01c,2025-12-30T18:00:47.543448,USER_0198,5697,VISA,659.41,USD,Apple Store,gas_station,purchase,Germany,Munich,False,,17,1,753,36
+TXN_7ed0fdc1-401,2025-12-30T18:00:47.832265,USER_0030,4089,AMEX,573.2,USD,Shell,online_shopping,transfer,UAE,Sharjah,False,,7,1,3556,4
+TXN_923a70d0-e31,2025-12-30T18:00:48.051683,USER_0225,7847,DISCOVER,758.7,USD,Airbnb,electronics,withdrawal,Spain,Barcelona,False,,15,1,1395,16
+TXN_e3da569a-992,2025-12-30T18:00:48.294084,USER_0124,3590,MASTERCARD,756.09,USD,Spotify,gas_station,withdrawal,UAE,Sharjah,False,,21,1,3296,38
+TXN_2e86a88e-e9d,2025-12-30T18:00:48.575734,USER_0467,9518,MASTERCARD,506.85,USD,Shell,retail,online_payment,Germany,Munich,False,,23,1,232,36
+TXN_23f5fe02-a96,2025-12-30T18:00:48.807492,USER_0092,4200,AMEX,55.5,USD,KFC,retail,transfer,UAE,Sharjah,False,,16,1,3080,40
+TXN_ab58a192-9f7,2025-12-30T18:00:49.547842,USER_0131,9481,DISCOVER,711.63,USD,Shell,fashion,online_payment,UAE,Dubai,False,,15,1,475,8
+TXN_866faf85-281,2025-12-30T18:00:50.678734,USER_0481,1020,MASTERCARD,626.27,USD,Total,online_shopping,transfer,Germany,Berlin,False,,22,1,1784,33
+TXN_53c32a27-ed9,2025-12-30T18:00:51.674272,USER_0396,6679,AMEX,770.23,USD,Starbucks,retail,purchase,France,Nice,False,,18,1,3244,28
+TXN_614286f0-f9c,2025-12-30T18:00:51.891576,USER_0160,4822,MASTERCARD,757.66,USD,Marjane,retail,purchase,UK,London,False,,12,1,3340,3
+TXN_0b422bcc-331,2025-12-30T18:00:52.102631,USER_0480,6847,MASTERCARD,786.6,USD,Starbucks,entertainment,transfer,UK,Liverpool,False,,9,1,170,36
+TXN_3b178981-022,2025-12-30T18:00:52.337652,USER_0099,0842,DISCOVER,313.7,USD,Spotify,travel,transfer,Germany,Berlin,False,,20,1,1891,39
+TXN_26cfc647-37d,2025-12-30T18:00:52.602595,USER_0136,6243,AMEX,767.75,USD,Expedia,grocery,online_payment,Germany,Frankfurt,False,,8,1,3393,17
+TXN_c0352774-dc1,2025-12-30T18:00:52.820237,USER_0004,2580,VISA,423.92,USD,Target,fashion,transfer,Spain,Seville,False,,10,1,931,28
+TXN_513e7a51-509,2025-12-30T18:00:53.057346,USER_0027,9220,VISA,728.71,USD,Afriquia,grocery,transfer,Spain,Valencia,False,,15,1,2275,13
+TXN_d9466e7e-e49,2025-12-30T18:00:53.386850,USER_0288,8537,VISA,371.04,USD,Starbucks,travel,purchase,Morocco,Marrakech,False,,23,1,110,11
+TXN_310a3a87-fb7,2025-12-30T18:00:53.867154,USER_0163,7774,AMEX,190.58,USD,KFC,fashion,purchase,UK,London,False,,18,1,1257,11
+TXN_e8fa79bd-87f,2025-12-30T18:00:54.080165,USER_0469,7862,DISCOVER,763.44,USD,Carrefour,gas_station,purchase,UAE,Abu Dhabi,False,,11,1,1072,17
+TXN_3ebd21b9-c06,2025-12-30T18:00:54.331210,USER_0387,5700,DISCOVER,528.25,USD,Netflix,electronics,withdrawal,UAE,Abu Dhabi,False,,20,1,3123,9
+TXN_0c56d002-779,2025-12-30T18:00:54.611563,USER_0224,1518,AMEX,1840.91,USD,Expedia,restaurant,transfer,Spain,Seville,True,unusual_time,0,1,340,8724
+TXN_83a94115-b37,2025-12-30T18:00:54.844719,USER_0441,7402,AMEX,732.18,USD,Google Play,travel,withdrawal,USA,Los Angeles,False,,12,1,1831,36
+TXN_9094fae8-41d,2025-12-30T18:00:55.133938,USER_0452,2207,VISA,665.66,USD,Spotify,entertainment,purchase,France,Marseille,False,,12,1,1465,48
+TXN_03688c01-986,2025-12-30T18:00:55.621663,USER_0207,8494,MASTERCARD,16499.44,USD,Marjane,fashion,withdrawal,USA,Los Angeles,True,high_amount,11,1,114,2070
+TXN_336cb859-913,2025-12-30T18:00:56.263691,USER_0327,8471,DISCOVER,495.08,USD,Walmart,online_shopping,transfer,UAE,Abu Dhabi,False,,23,1,3374,50
+TXN_0149ae76-099,2025-12-30T18:00:56.633476,USER_0193,7199,AMEX,626.38,USD,BP,retail,online_payment,UAE,Sharjah,False,,18,1,767,28
+TXN_5f8020af-383,2025-12-30T18:00:57.012244,USER_0337,1476,MASTERCARD,2138.87,USD,Target,grocery,online_payment,Philippines,Unknown,True,multiple_countries,12,1,270,3258
+TXN_a6a25501-e40,2025-12-30T18:00:57.278818,USER_0453,7049,DISCOVER,932.29,USD,Marjane,electronics,purchase,UK,Liverpool,False,,7,1,1032,11
+TXN_9c31c330-f97,2025-12-30T18:00:57.718146,USER_0350,3129,DISCOVER,660.45,USD,Netflix,restaurant,purchase,Germany,Hamburg,False,,18,1,1579,35
+TXN_69d3c9f9-eae,2025-12-30T18:00:58.295640,USER_0025,7194,MASTERCARD,375.68,USD,BP,grocery,withdrawal,UK,London,False,,23,1,144,47
+TXN_ad007785-6ab,2025-12-30T18:00:58.534522,USER_0146,1611,AMEX,622.13,USD,KFC,travel,online_payment,UAE,Dubai,True,unusual_time,5,1,101,7031
+TXN_fd06eb54-46e,2025-12-30T18:00:58.748093,USER_0424,8183,MASTERCARD,43.57,USD,Booking.com,retail,transfer,France,Lyon,False,,7,1,2002,36
+TXN_37484587-732,2025-12-30T18:00:59.022266,USER_0294,5893,MASTERCARD,247.56,USD,Afriquia,travel,purchase,Morocco,Rabat,False,,18,1,672,47
+TXN_f367a064-1e7,2025-12-30T18:00:59.473943,USER_0053,6840,DISCOVER,808.53,USD,Starbucks,travel,withdrawal,Spain,Valencia,False,,16,1,2393,33
+TXN_661ed631-6c7,2025-12-30T18:01:00.095293,USER_0285,0246,DISCOVER,665.6,USD,Spotify,gas_station,purchase,Germany,Hamburg,False,,17,1,786,7
+TXN_32d74a7b-af5,2025-12-30T18:01:00.653213,USER_0211,5385,DISCOVER,574.26,USD,KFC,gas_station,withdrawal,Germany,Munich,False,,6,1,1739,45
+TXN_7e6f9a3a-c8f,2025-12-30T18:01:01.180213,USER_0064,0052,MASTERCARD,816.89,USD,Google Play,restaurant,transfer,Morocco,Marrakech,False,,11,1,1814,6
+TXN_84e6c078-438,2025-12-30T18:01:01.588219,USER_0494,4297,AMEX,428.45,USD,Starbucks,grocery,transfer,Germany,Munich,False,,9,1,1877,28
+TXN_4e63632f-173,2025-12-30T18:01:01.924691,USER_0410,3399,MASTERCARD,856.66,USD,Spotify,fashion,purchase,USA,Los Angeles,False,,20,1,3593,32
+TXN_9c86021a-f89,2025-12-30T18:01:02.780452,USER_0164,9112,AMEX,859.58,USD,Target,entertainment,withdrawal,Germany,Hamburg,False,,16,1,470,43
+TXN_97fec21e-86d,2025-12-30T18:01:03.007441,USER_0293,1128,VISA,265.83,USD,BP,grocery,online_payment,France,Nice,False,,9,1,3077,10
+TXN_7ace6413-b8b,2025-12-30T18:01:03.342741,USER_0399,6997,MASTERCARD,203.41,USD,Booking.com,gas_station,online_payment,Morocco,Tangier,False,,17,1,3128,39
+TXN_9d8257af-33d,2025-12-30T18:01:03.754390,USER_0146,9712,VISA,738.4,USD,Starbucks,electronics,purchase,USA,Chicago,False,,22,1,1558,23
+TXN_e4fc5bca-d95,2025-12-30T18:01:04.024378,USER_0106,1181,VISA,616.38,USD,Airbnb,restaurant,purchase,UK,Manchester,False,,12,1,561,38
+TXN_7789a907-e9a,2025-12-30T18:01:04.263739,USER_0102,9475,AMEX,2227.99,USD,Marjane,grocery,withdrawal,Germany,Munich,True,unusual_time,0,1,83,3898
+TXN_8e9282ef-3dc,2025-12-30T18:01:04.507694,USER_0268,3775,AMEX,435.89,USD,Afriquia,retail,purchase,USA,Houston,False,,21,1,3286,16
+TXN_109b810d-2a9,2025-12-30T18:01:04.746570,USER_0054,5325,VISA,955.75,USD,Airbnb,restaurant,transfer,UAE,Abu Dhabi,False,,23,1,2983,13
+TXN_a1d0ccca-fff,2025-12-30T18:01:05.105678,USER_0196,4485,AMEX,572.89,USD,Walmart,travel,transfer,UAE,Abu Dhabi,False,,22,1,2726,28
+TXN_f082b8f1-f1e,2025-12-30T18:01:05.320090,USER_0030,0443,DISCOVER,484.62,USD,Carrefour,restaurant,transfer,Spain,Barcelona,False,,18,1,796,36
+TXN_3fa3bf33-b09,2025-12-30T18:01:05.539625,USER_0311,6459,VISA,707.23,USD,Booking.com,restaurant,online_payment,UAE,Dubai,False,,7,1,3117,11
+TXN_04653646-e1a,2025-12-30T18:01:05.838608,USER_0481,9958,DISCOVER,443.61,USD,KFC,retail,withdrawal,Morocco,Fes,False,,6,1,84,14
+TXN_f33240a8-8d5,2025-12-30T18:01:06.108197,USER_0302,1623,AMEX,1712.1,USD,BP,electronics,online_payment,USA,Houston,True,unusual_time,2,1,236,9557
+TXN_e4da2c83-adc,2025-12-30T18:01:06.561769,USER_0156,9068,MASTERCARD,949.33,USD,Airbnb,retail,online_payment,France,Toulouse,False,,19,1,1149,17
+TXN_e4bd0dce-551,2025-12-30T18:01:06.914130,USER_0185,6157,VISA,109.81,USD,Starbucks,restaurant,withdrawal,USA,Miami,False,,6,1,3399,30
+TXN_230af4af-bad,2025-12-30T18:01:08.110943,USER_0285,4123,AMEX,917.13,USD,KFC,retail,transfer,UAE,Abu Dhabi,False,,18,1,1791,43
+TXN_cf901bf2-a74,2025-12-30T18:01:08.568910,USER_0004,3012,AMEX,82.02,USD,Marjane,gas_station,withdrawal,France,Nice,False,,11,1,3286,46
+TXN_23d7b3d2-bcc,2025-12-30T18:01:08.892837,USER_0324,1939,DISCOVER,363.09,USD,Target,entertainment,purchase,France,Marseille,False,,21,1,3466,40
+TXN_231dac85-1b0,2025-12-30T18:01:09.422494,USER_0170,4420,VISA,915.17,USD,Pizza Hut,online_shopping,transfer,China,Unknown,True,foreign_country,15,1,108,9828
+TXN_ff5934b6-d30,2025-12-30T18:01:09.743766,USER_0327,3947,AMEX,591.63,USD,Afriquia,entertainment,transfer,UK,Birmingham,False,,13,1,3002,25
+TXN_fbf502e7-3dc,2025-12-30T18:01:11.063753,USER_0237,3099,AMEX,568.3,USD,Pizza Hut,restaurant,transfer,UK,Liverpool,False,,22,1,1158,15
+TXN_ca192bf1-b70,2025-12-30T18:01:11.347712,USER_0431,7770,VISA,1093.13,USD,Carrefour,electronics,purchase,Morocco,Marrakech,True,rapid_succession,15,1,137,5964
+TXN_4bdcc2fe-553,2025-12-30T18:01:11.574361,USER_0081,5248,VISA,840.57,USD,Apple Store,fashion,purchase,USA,Miami,False,,11,1,277,50
+TXN_36b92528-32e,2025-12-30T18:01:12.236096,USER_0119,2587,MASTERCARD,39.39,USD,Shell,electronics,withdrawal,UK,London,False,,17,1,816,49
+TXN_1238da13-4b3,2025-12-30T18:01:13.172494,USER_0350,6900,VISA,921.81,USD,Shell,grocery,withdrawal,France,Toulouse,False,,8,1,1898,34
+TXN_f52b69da-cbc,2025-12-30T18:01:13.911190,USER_0115,7077,AMEX,461.51,USD,Apple Store,gas_station,purchase,France,Lyon,False,,14,1,1386,34
+TXN_20dfef63-6a9,2025-12-30T18:01:14.314339,USER_0021,7479,VISA,131.7,USD,Airbnb,entertainment,transfer,UK,London,False,,15,1,79,1
+TXN_119dc7cb-b4e,2025-12-30T18:01:14.605269,USER_0154,0844,VISA,736.62,USD,BP,restaurant,purchase,Morocco,Rabat,False,,15,1,3497,15
+TXN_587e64f1-43d,2025-12-30T18:01:14.838597,USER_0363,8139,DISCOVER,854.2,USD,Amazon,gas_station,purchase,UK,Birmingham,False,,18,1,958,5
+TXN_634abf73-ff7,2025-12-30T18:01:15.241284,USER_0002,4471,DISCOVER,551.01,USD,Booking.com,entertainment,online_payment,Spain,Madrid,False,,14,1,331,38
+TXN_e49e179c-eb2,2025-12-30T18:01:15.635161,USER_0318,8042,VISA,807.82,USD,Pizza Hut,restaurant,purchase,Germany,Berlin,False,,19,1,2193,44
+TXN_2fdcf447-6b8,2025-12-30T18:01:15.868233,USER_0392,0795,MASTERCARD,677.56,USD,Netflix,retail,online_payment,France,Toulouse,False,,8,1,1349,11
+TXN_15d3dca2-e3d,2025-12-30T18:01:16.093667,USER_0018,3388,VISA,161.52,USD,Booking.com,entertainment,purchase,Spain,Valencia,False,,17,1,1673,2
+TXN_bd7f9ec3-306,2025-12-30T18:01:16.433677,USER_0068,5620,AMEX,894.96,USD,Starbucks,retail,transfer,France,Paris,False,,19,1,3135,32
+TXN_82306673-347,2025-12-30T18:01:17.185608,USER_0096,8164,DISCOVER,542.93,USD,Apple Store,entertainment,purchase,France,Lyon,False,,15,1,888,47
+TXN_50246343-357,2025-12-30T18:01:17.547325,USER_0490,5062,AMEX,464.44,USD,Walmart,retail,transfer,UAE,Dubai,False,,16,1,1593,36
+TXN_9d7a78ea-f7f,2025-12-30T18:01:17.813863,USER_0108,0263,AMEX,203.08,USD,Pizza Hut,travel,online_payment,Morocco,Marrakech,False,,8,1,2644,0
+TXN_8a3348bd-fea,2025-12-30T18:01:18.081088,USER_0275,1756,DISCOVER,586.31,USD,Starbucks,retail,purchase,UAE,Abu Dhabi,False,,14,1,2700,2
+TXN_bec1fb48-767,2025-12-30T18:01:18.469865,USER_0478,7454,MASTERCARD,753.29,USD,Amazon,grocery,transfer,UK,Liverpool,False,,19,1,3616,0
+TXN_55a94cf8-8aa,2025-12-30T18:01:18.687739,USER_0182,2067,VISA,878.6,USD,Starbucks,entertainment,purchase,Spain,Madrid,False,,12,1,624,43
+TXN_a83df972-96e,2025-12-30T18:01:18.928596,USER_0139,5384,MASTERCARD,997.87,USD,Shell,fashion,transfer,UK,London,False,,23,1,1322,25
+TXN_8e05a7d7-aaa,2025-12-30T18:01:19.177003,USER_0230,4968,VISA,697.89,USD,Apple Store,travel,purchase,UAE,Sharjah,False,,21,1,2717,47
+TXN_c7c4aeb2-10b,2025-12-30T18:01:19.398388,USER_0007,2450,AMEX,487.29,USD,Afriquia,electronics,online_payment,UAE,Sharjah,False,,8,1,908,36
+TXN_c0ffe3fd-1d2,2025-12-30T18:01:19.618564,USER_0169,2119,MASTERCARD,936.54,USD,Spotify,retail,transfer,USA,Miami,False,,9,1,1615,17
+TXN_8dafc36e-fa5,2025-12-30T18:01:19.831418,USER_0085,5999,DISCOVER,14.82,USD,BP,online_shopping,transfer,Morocco,Fes,False,,18,1,2343,30
+TXN_1c8b4c1f-b7a,2025-12-30T18:01:20.052337,USER_0153,8226,VISA,357.4,USD,Target,gas_station,purchase,France,Marseille,False,,22,1,3296,46
+TXN_f4e35046-08f,2025-12-30T18:01:20.281673,USER_0388,3875,AMEX,812.31,USD,Marjane,fashion,transfer,France,Toulouse,False,,16,1,2759,22
+TXN_96774abd-13a,2025-12-30T18:01:20.521011,USER_0360,9684,AMEX,803.9,USD,Google Play,gas_station,withdrawal,Nigeria,Unknown,True,foreign_country,12,1,65,8088
+TXN_7e8eb8bb-bd6,2025-12-30T18:01:20.727053,USER_0264,1298,MASTERCARD,425.7,USD,Starbucks,fashion,purchase,USA,Los Angeles,False,,19,1,3185,32
+TXN_037b1bff-2de,2025-12-30T18:01:20.930939,USER_0272,1181,DISCOVER,288.97,USD,Google Play,gas_station,transfer,Germany,Munich,False,,15,1,1010,30
+TXN_e41e8777-577,2025-12-30T18:01:21.141035,USER_0072,4102,VISA,597.92,USD,Netflix,restaurant,online_payment,Morocco,Agadir,False,,11,1,1507,23
+TXN_cd9c3bef-8f8,2025-12-30T18:01:21.348306,USER_0097,9271,DISCOVER,809.37,USD,BP,fashion,withdrawal,USA,Miami,False,,23,1,2652,1
+TXN_fc9f4e5f-c15,2025-12-30T18:01:21.611946,USER_0341,9390,VISA,95.63,USD,McDonalds,entertainment,withdrawal,Germany,Frankfurt,False,,9,1,3646,22
+TXN_1356cf02-e06,2025-12-30T18:01:22.149525,USER_0221,1748,DISCOVER,124.23,USD,Netflix,restaurant,purchase,Germany,Hamburg,False,,22,1,434,9
+TXN_ce88b064-a36,2025-12-30T18:01:22.360201,USER_0388,2990,AMEX,738.65,USD,Total,retail,transfer,France,Paris,True,rapid_succession,15,1,183,6235
+TXN_4161635e-adc,2025-12-30T18:01:22.571930,USER_0152,9812,MASTERCARD,578.26,USD,BP,fashion,online_payment,Morocco,Agadir,False,,6,1,3426,32
+TXN_49d40fa6-cea,2025-12-30T18:01:22.840201,USER_0054,7091,AMEX,801.09,USD,Marjane,online_shopping,transfer,USA,Houston,False,,15,1,3020,23
+TXN_6e5b7c7e-aae,2025-12-30T18:01:23.054337,USER_0428,9620,MASTERCARD,552.38,USD,Spotify,entertainment,withdrawal,UAE,Dubai,False,,7,1,1611,7
+TXN_4e16f9a0-7cd,2025-12-30T18:01:23.520116,USER_0481,9320,VISA,300.05,USD,Booking.com,fashion,transfer,USA,New York,False,,12,1,512,28
+TXN_9cc7d423-fee,2025-12-30T18:01:23.997719,USER_0412,0089,VISA,74.64,USD,Spotify,gas_station,withdrawal,UK,London,False,,14,1,3443,50
+TXN_cb7fe130-d0a,2025-12-30T18:01:24.222194,USER_0131,2888,DISCOVER,74.75,USD,Expedia,fashion,withdrawal,Germany,Munich,False,,6,1,1660,44
+TXN_8e4aef32-37c,2025-12-30T18:01:24.494733,USER_0317,9288,DISCOVER,440.98,USD,Total,online_shopping,online_payment,Germany,Munich,False,,10,1,2174,47
+TXN_05f80d0c-4b4,2025-12-30T18:01:24.709600,USER_0237,3660,VISA,48.61,USD,Starbucks,entertainment,online_payment,UK,Birmingham,False,,14,1,3594,18
+TXN_e4d0e89e-742,2025-12-30T18:01:24.926845,USER_0248,1054,MASTERCARD,449.14,USD,Expedia,retail,purchase,Spain,Valencia,False,,13,1,2795,0
+TXN_8c7f3155-062,2025-12-30T18:01:25.504679,USER_0175,9198,DISCOVER,28.36,USD,Walmart,entertainment,transfer,UK,Liverpool,False,,11,1,3448,12
+TXN_39f1f3c5-a11,2025-12-30T18:01:25.895921,USER_0188,0524,DISCOVER,686.75,USD,KFC,electronics,transfer,UK,Liverpool,False,,7,1,3135,42
+TXN_caaef5c0-a1f,2025-12-30T18:01:26.102783,USER_0379,2363,AMEX,655.21,USD,Shell,gas_station,withdrawal,Morocco,Casablanca,False,,18,1,1139,19
+TXN_68e5726d-e50,2025-12-30T18:01:26.313174,USER_0332,4415,DISCOVER,831.08,USD,KFC,fashion,online_payment,Germany,Frankfurt,False,,8,1,1037,43
+TXN_530c7903-294,2025-12-30T18:01:26.548127,USER_0277,8025,VISA,87.8,USD,Pizza Hut,restaurant,withdrawal,France,Lyon,False,,20,1,1489,23
+TXN_9dcce380-89c,2025-12-30T18:01:26.967070,USER_0482,6981,DISCOVER,2866.99,USD,Amazon,grocery,purchase,USA,Miami,True,unusual_time,2,1,140,3804
+TXN_f8da28e1-622,2025-12-30T18:01:28.634658,USER_0278,4836,AMEX,251.17,USD,Carrefour,online_shopping,transfer,France,Lyon,False,,6,1,375,0
+TXN_d5a5dc6f-6b9,2025-12-30T18:01:29.256674,USER_0158,1444,VISA,938.01,USD,Starbucks,gas_station,purchase,Germany,Hamburg,False,,8,1,1894,46
+TXN_980ba1dd-94d,2025-12-30T18:01:29.704200,USER_0008,6594,DISCOVER,62.53,USD,Pizza Hut,fashion,purchase,Morocco,Casablanca,False,,6,1,585,43
+TXN_43be6d95-2c0,2025-12-30T18:01:30.116945,USER_0294,1961,VISA,456.2,USD,BP,grocery,withdrawal,Spain,Seville,False,,13,1,2050,38
+TXN_025ec34e-8bd,2025-12-30T18:01:30.620391,USER_0474,9676,AMEX,252.34,USD,Airbnb,travel,withdrawal,France,Paris,False,,7,1,1256,40
+TXN_3aeb8783-01f,2025-12-30T18:01:31.197582,USER_0497,6513,VISA,619.38,USD,Walmart,restaurant,withdrawal,Morocco,Agadir,False,,12,1,431,24
+TXN_59f46470-252,2025-12-30T18:01:31.629166,USER_0205,6758,AMEX,947.92,USD,Netflix,electronics,online_payment,Morocco,Tangier,False,,21,1,984,6
+TXN_7e036b6a-9d0,2025-12-30T18:01:32.094689,USER_0220,6646,AMEX,254.64,USD,Expedia,gas_station,purchase,Morocco,Tangier,False,,17,1,3036,18
+TXN_a296e263-9dd,2025-12-30T18:01:32.589627,USER_0328,3820,DISCOVER,165.08,USD,Netflix,gas_station,transfer,UAE,Dubai,False,,8,1,375,33
+TXN_348b9bbe-b2c,2025-12-30T18:01:33.171008,USER_0023,2689,DISCOVER,1206.65,USD,Starbucks,gas_station,withdrawal,UK,Birmingham,True,rapid_succession,14,1,75,4375
+TXN_ab15e038-330,2025-12-30T18:01:33.799786,USER_0372,1724,AMEX,800.37,USD,BP,online_shopping,transfer,Spain,Valencia,False,,8,1,1153,2
+TXN_2fa997ab-327,2025-12-30T18:01:34.033384,USER_0282,7461,VISA,792.8,USD,Walmart,fashion,transfer,UK,Birmingham,False,,22,1,2579,12
+TXN_d0415f51-71d,2025-12-30T18:01:34.347735,USER_0192,2094,MASTERCARD,686.13,USD,Marjane,online_shopping,transfer,UK,Manchester,False,,11,1,38,2
+TXN_e2f766e4-456,2025-12-30T18:01:34.818822,USER_0132,7009,VISA,224.9,USD,Netflix,grocery,transfer,Germany,Frankfurt,False,,10,1,1376,23
+TXN_53421d0f-f46,2025-12-30T18:01:35.254493,USER_0299,8854,AMEX,619.4,USD,KFC,restaurant,purchase,France,Paris,False,,7,1,580,22
+TXN_95038ebc-f4f,2025-12-30T18:01:35.497118,USER_0309,3133,DISCOVER,735.41,USD,Total,fashion,purchase,USA,Miami,False,,13,1,3068,19
+TXN_b4e7d0b3-46f,2025-12-30T18:01:35.712906,USER_0472,4955,DISCOVER,498.01,USD,Apple Store,restaurant,transfer,Morocco,Agadir,False,,9,1,1047,13
+TXN_1da9661b-92d,2025-12-30T18:01:35.939657,USER_0067,9900,DISCOVER,861.41,USD,Pizza Hut,electronics,withdrawal,Germany,Hamburg,False,,14,1,1545,35
+TXN_44261b5c-f1e,2025-12-30T18:01:36.147535,USER_0222,7208,VISA,217.74,USD,Carrefour,grocery,purchase,Spain,Barcelona,False,,13,1,846,6
+TXN_4e9e9b57-f06,2025-12-30T18:01:36.363911,USER_0007,8064,VISA,35.0,USD,Apple Store,entertainment,withdrawal,USA,New York,False,,12,1,2542,13
+TXN_9583928e-a34,2025-12-30T18:01:36.589903,USER_0446,1019,VISA,973.43,USD,KFC,fashion,online_payment,UAE,Dubai,False,,9,1,2876,35
+TXN_5846414d-563,2025-12-30T18:01:36.798087,USER_0256,8074,AMEX,123.0,USD,Starbucks,restaurant,transfer,France,Paris,False,,9,1,2749,38
+TXN_1a701bc4-ddf,2025-12-30T18:01:37.008863,USER_0308,5689,VISA,723.34,USD,BP,travel,transfer,UK,Birmingham,False,,20,1,1155,48
+TXN_30f3bb38-61e,2025-12-30T18:01:37.221917,USER_0495,8170,AMEX,562.19,USD,Total,fashion,purchase,France,Paris,False,,20,1,2105,19
+TXN_36912b28-253,2025-12-30T18:01:37.478753,USER_0266,6751,AMEX,1179.36,USD,Airbnb,retail,withdrawal,France,Paris,True,rapid_succession,10,1,179,6483
+TXN_1e0eebd8-68e,2025-12-30T18:01:37.702973,USER_0260,8164,VISA,830.6,USD,BP,restaurant,transfer,USA,Houston,False,,17,1,603,4
+TXN_f95cd4a4-40d,2025-12-30T18:01:37.992322,USER_0121,6509,DISCOVER,14.5,USD,Google Play,electronics,purchase,France,Nice,False,,23,1,543,45
+TXN_06365827-7c1,2025-12-30T18:01:38.253432,USER_0146,6490,MASTERCARD,433.06,USD,Google Play,retail,online_payment,UAE,Abu Dhabi,False,,15,1,2726,50
+TXN_67ef6889-9d4,2025-12-30T18:01:38.501130,USER_0261,2196,DISCOVER,727.61,USD,Amazon,grocery,transfer,France,Toulouse,False,,11,1,378,17
+TXN_ac7e0f10-790,2025-12-30T18:01:38.726439,USER_0466,1485,AMEX,78.54,USD,Shell,fashion,online_payment,Morocco,Casablanca,False,,15,1,1427,8
+TXN_bfa3c94d-bf1,2025-12-30T18:01:38.972485,USER_0044,0511,MASTERCARD,295.55,USD,Afriquia,online_shopping,online_payment,Morocco,Tangier,False,,15,1,2673,29
+TXN_18f6d373-6ec,2025-12-30T18:01:39.207220,USER_0172,6583,VISA,684.07,USD,BP,travel,online_payment,UK,Liverpool,False,,16,1,3309,20
+TXN_595b73f2-1e7,2025-12-30T18:01:39.417324,USER_0066,4669,VISA,535.02,USD,Shell,fashion,withdrawal,UAE,Dubai,False,,6,1,2135,5
+TXN_df48dea1-a78,2025-12-30T18:01:39.662962,USER_0152,7465,MASTERCARD,776.74,USD,Spotify,retail,transfer,UAE,Dubai,False,,16,1,145,10
+TXN_59985cc9-b21,2025-12-30T18:01:40.033990,USER_0048,6649,DISCOVER,20.29,USD,Airbnb,gas_station,transfer,France,Paris,False,,17,1,351,32
+TXN_cde4bcd0-561,2025-12-30T18:01:40.371908,USER_0043,3284,DISCOVER,752.06,USD,McDonalds,online_shopping,transfer,Spain,Valencia,False,,17,1,2638,23
+TXN_324d81cc-8cd,2025-12-30T18:01:40.634778,USER_0167,1646,MASTERCARD,330.7,USD,KFC,electronics,online_payment,UK,London,False,,9,1,2056,20
+TXN_de9d6271-9e1,2025-12-30T18:01:40.946397,USER_0177,7981,DISCOVER,717.82,USD,Pizza Hut,electronics,transfer,Spain,Barcelona,False,,16,1,1129,20
+TXN_475bd31e-5fa,2025-12-30T18:01:41.332766,USER_0188,5754,VISA,14.29,USD,Walmart,gas_station,withdrawal,UK,Manchester,False,,20,1,2107,25
+TXN_97d33a45-eaf,2025-12-30T18:01:41.647072,USER_0236,0997,MASTERCARD,929.93,USD,KFC,grocery,online_payment,Germany,Berlin,False,,15,1,2423,40
+TXN_69014a45-c9e,2025-12-30T18:01:42.414829,USER_0496,4505,MASTERCARD,118.95,USD,Airbnb,entertainment,purchase,UK,Birmingham,False,,6,1,1345,4
+TXN_14ab9305-f62,2025-12-30T18:01:43.323860,USER_0406,6538,AMEX,444.15,USD,Expedia,grocery,purchase,France,Marseille,False,,18,1,2799,20
+TXN_9ced9ae1-48a,2025-12-30T18:01:44.081953,USER_0345,7394,DISCOVER,41.35,USD,Marjane,electronics,online_payment,UAE,Dubai,False,,16,1,3164,16
+TXN_bc1dd610-748,2025-12-30T18:01:44.838578,USER_0000,3785,VISA,46.09,USD,Google Play,gas_station,transfer,Morocco,Tangier,False,,22,1,2706,9
+TXN_4b0cd481-a9f,2025-12-30T18:01:45.562521,USER_0171,9789,VISA,2340.23,USD,Shell,grocery,withdrawal,China,Unknown,True,foreign_country,13,1,85,6389
+TXN_3df70b1f-a4d,2025-12-30T18:01:46.908717,USER_0162,7647,VISA,802.07,USD,Walmart,grocery,purchase,USA,Houston,False,,21,1,2835,3
+TXN_e948457d-817,2025-12-30T18:01:47.302601,USER_0053,6568,AMEX,839.44,USD,Pizza Hut,restaurant,online_payment,Germany,Berlin,False,,6,1,1625,34
+TXN_9a906c2c-e32,2025-12-30T18:01:47.770692,USER_0081,9132,MASTERCARD,575.79,USD,Amazon,restaurant,purchase,Germany,Frankfurt,False,,19,1,762,48
+TXN_308822d0-fec,2025-12-30T18:01:48.694943,USER_0452,7199,VISA,158.45,USD,Expedia,entertainment,purchase,Morocco,Casablanca,False,,16,1,1705,34
+TXN_e9f5d01c-247,2025-12-30T18:01:49.683950,USER_0216,2188,MASTERCARD,71.34,USD,Afriquia,gas_station,withdrawal,UK,Birmingham,False,,10,1,2152,16
